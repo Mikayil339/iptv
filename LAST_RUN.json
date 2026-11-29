@@ -1,16 +1,16 @@
 {
-  "channels": 590,
-  "healthy": 492,
+  "channels": 592,
+  "healthy": 493,
   "replaced": 0,
   "groups": {
     "Azərbaycan": 25,
-    "Futbol və idman": 153,
+    "Futbol və idman": 155,
     "Türkiyə": 196,
     "Türk Filmləri və Dublyaj": 3,
     "Rusiya": 209,
     "1080p Russian Movies": 4
   },
-  "checked_at_utc": "2026-11-28T20:22:08+00:00",
+  "checked_at_utc": "2026-11-29T07:45:22+00:00",
   "required_channels": {
     "trtbelgesel.tr": true,
     "pobeda.ru": true,
