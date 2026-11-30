@@ -134,7 +134,7 @@ def main():
             data=fallback(entry['name'])
         slug=re.sub('[^a-z0-9.-]','-',cid.casefold())[:90]
         path='logos/'+slug+'-'+hashlib.sha256(data).hexdigest()[:12]+'.png'
-        (ROOT/path).write_bytes(data)
+        refresh.atomic_write_bytes(ROOT/path, data)
         return cid,{'path':path,'source':used,'fallback':is_fallback,'checked_at':now.isoformat(timespec='seconds')}
     # One logo fetch per channel even when a feed occurs more than once.
     unique={refresh.identity(e):e for e in entries}
@@ -142,9 +142,9 @@ def main():
         for cid,info in ex.map(process,unique.values()):new[cid]=info
     for entry in entries:
         cid=refresh.identity(entry);entry['attrs']=re.sub(r' tvg-logo="[^"]*"','',entry['attrs'])+' tvg-logo="'+BASE+new[cid]['path']+'"'
-    (ROOT/'playlist.m3u8').write_text(refresh.render(entries),encoding='utf-8')
+    refresh.atomic_write(ROOT/'playlist.m3u8', refresh.render(entries))
     report={'checked_at':now.isoformat(timespec='seconds'),'metadata_error':api_error,'supplemental_error':supplemental_error,'channels':new}
-    report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    refresh.atomic_write(report_path, json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print('Logos:',len(new),'real:',sum(not x['fallback'] for x in new.values()),'fallback:',sum(x['fallback'] for x in new.values()))
 
 if __name__=='__main__':main()
