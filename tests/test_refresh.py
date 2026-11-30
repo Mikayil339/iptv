@@ -4,6 +4,7 @@ import unittest
 from unittest.mock import patch
 import tempfile
 import json
+import os
 spec=importlib.util.spec_from_file_location('refresh',Path(__file__).parents[1]/'scripts/refresh.py')
 r=importlib.util.module_from_spec(spec);spec.loader.exec_module(r)
 class Tests(unittest.TestCase):
@@ -25,6 +26,15 @@ class Tests(unittest.TestCase):
  def test_nested_hls_segment(self):
   with patch.object(r,'fetch',side_effect=[(b'#EXTM3U\n#EXT-X-STREAM-INF:RESOLUTION=1280x720\nchild.m3u8\n',self.e['url']),(b'#EXTM3U\n#EXTINF:4,\nsegment.ts\n','https://example.org/child.m3u8'),(b'G'*188,'https://example.org/segment.ts')]):
    x=r.probe(self.e);self.assertTrue(x['ok']);self.assertEqual(x['height'],720)
+ def test_exthttp_headers_are_forwarded(self):
+  e={**self.e,'options':['#EXTHTTP:{"User-Agent":"TestPlayer","Referer":"https://example.org/"}']}
+  self.assertEqual(r.headers_for(e),{'User-Agent':'TestPlayer','Referer':'https://example.org/'})
+ def test_atomic_write_replaces_complete_file(self):
+  with tempfile.TemporaryDirectory() as d:
+   p=Path(d)/'result.json'; p.write_text('old')
+   r.atomic_write(p,'new')
+   self.assertEqual(p.read_text(),'new')
+   self.assertEqual(list(Path(d).iterdir()),[p])
  def test_source_outage_keeps_all_channels(self):
   with tempfile.TemporaryDirectory() as d:
    p=Path(d);(p/'playlist.m3u8').write_text(r.render([self.e]));(p/'sources.json').write_text('{"playlists":[]}')
