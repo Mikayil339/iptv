@@ -7,7 +7,7 @@
       "check": {
         "ok": true,
         "height": 1080,
-        "seconds": 3.41,
+        "seconds": 1.77,
         "width": 1920,
         "resolution_verified": true
       }
@@ -18,7 +18,7 @@
       "check": {
         "ok": true,
         "height": 576,
-        "seconds": 1.42,
+        "seconds": 1.1,
         "width": 1024,
         "resolution_verified": true
       }
@@ -30,18 +30,17 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.36
+        "seconds": 0.26
       }
     },
     "evrokino.ru": {
       "name": "Evrokino HD (576p)",
       "group": "Rusiya",
       "check": {
-        "ok": true,
-        "height": 576,
-        "seconds": 1.46,
-        "width": 720,
-        "resolution_verified": true
+        "ok": false,
+        "error": "HTTP Error 404: Not Found",
+        "height": 0,
+        "seconds": 0.49
       }
     },
     "film.screen.tr": {
@@ -50,7 +49,7 @@
       "check": {
         "ok": true,
         "height": 1080,
-        "seconds": 0.73,
+        "seconds": 0.65,
         "width": 1920,
         "resolution_verified": true
       }
@@ -61,20 +60,19 @@
       "check": {
         "ok": true,
         "height": 1080,
-        "seconds": 1.56,
+        "seconds": 0.9,
         "width": 1920,
         "resolution_verified": true
       }
     },
     "kinotv.ru": {
       "name": "Kino TV HD (1080p)",
-      "group": "1080p Russian Movies",
+      "group": "Rusiya",
       "check": {
-        "ok": true,
-        "height": 1080,
-        "seconds": 1.47,
-        "width": 1920,
-        "resolution_verified": true
+        "ok": false,
+        "error": "HTTP Error 404: Not Found",
+        "height": 0,
+        "seconds": 0.49
       }
     },
     "mosfilmgoldcollection.ru": {
@@ -84,7 +82,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 1.39
+        "seconds": 1.0
       }
     },
     "nashemuzhskoe.ru": {
@@ -94,7 +92,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.38
+        "seconds": 0.26
       }
     },
     "nashenovoekino.ru": {
@@ -103,7 +101,7 @@
       "check": {
         "ok": true,
         "height": 576,
-        "seconds": 1.42,
+        "seconds": 1.63,
         "width": 1024,
         "resolution_verified": true
       }
@@ -114,7 +112,7 @@
       "check": {
         "ok": true,
         "height": 576,
-        "seconds": 2.14,
+        "seconds": 2.62,
         "width": 1024,
         "resolution_verified": true
       }
@@ -125,7 +123,7 @@
       "check": {
         "ok": true,
         "height": 576,
-        "seconds": 1.42,
+        "seconds": 1.1,
         "width": 1024,
         "resolution_verified": true
       }
@@ -155,18 +153,17 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.37
+        "seconds": 0.25
       }
     },
     "startair.ru": {
       "name": "START Air (1080p)",
-      "group": "1080p Russian Movies",
+      "group": "Rusiya",
       "check": {
-        "ok": true,
-        "height": 1080,
-        "seconds": 1.49,
-        "width": 1920,
-        "resolution_verified": true
+        "ok": false,
+        "error": "HTTP Error 404: Not Found",
+        "height": 0,
+        "seconds": 0.49
       }
     },
     "startworld.ru": {
@@ -176,7 +173,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.71
+        "seconds": 0.56
       }
     },
     "tivi6.tr": {
@@ -185,7 +182,7 @@
       "check": {
         "ok": true,
         "height": 720,
-        "seconds": 2.84,
+        "seconds": 1.97,
         "width": 1280,
         "resolution_verified": true
       }
@@ -205,7 +202,7 @@
       "check": {
         "ok": true,
         "height": 1080,
-        "seconds": 1.43,
+        "seconds": 1.11,
         "width": 1920,
         "resolution_verified": true
       }
