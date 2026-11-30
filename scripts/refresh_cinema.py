@@ -9,7 +9,7 @@ import re
 import subprocess
 from collections import Counter
 from urllib.parse import urljoin
-from refresh import ROOT, UA, attributes, country, fetch, identity, parse, probe, render, clean_candidate, headers_for
+from refresh import ROOT, UA, attributes, country, fetch, identity, parse, probe, render, clean_candidate, headers_for, atomic_write
 
 
 def set_attr(entry, key, value):
@@ -120,11 +120,11 @@ def main():
     replacements = {cid: entry for cid, entry, result in results if entry}
     updated = [replacements.pop(identity(e), e) for e in current]
     updated += list(replacements.values())
-    (ROOT / 'playlist.m3u8').write_text(render(updated), encoding='utf-8')
+    atomic_write(ROOT / 'playlist.m3u8', render(updated))
     report = {'source_errors': errors, 'channels': {cid: {'name': entry['name'] if entry else cid,
               'group': attributes(entry).get('group-title') if entry else None, 'check': result}
               for cid, entry, result in results}}
-    (ROOT / 'cinema_status.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+    atomic_write(ROOT / 'cinema_status.json', json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     overview_path = ROOT / 'LAST_RUN.json'
     overview = json.loads(overview_path.read_text()) if overview_path.exists() else {}
     overview.update(channels=len(updated), groups=dict(Counter(attributes(e).get('group-title', '') for e in updated)))
@@ -145,9 +145,9 @@ def main():
                 info['status'] = 'cinema_verified' if qualifies(checked[cid], profiles[cid]['min_height']) else 'cinema_quality_unavailable'
             channels[attributes(entry).get('group-title', '') + ':' + cid] = info
         health['channels'] = channels
-        health_path.write_text(json.dumps(health, ensure_ascii=False, indent=2) + '\n')
+        atomic_write(health_path, json.dumps(health, ensure_ascii=False, indent=2) + '\n')
         overview['healthy'] = sum(i.get('check', {}).get('ok', False) for i in channels.values())
-    overview_path.write_text(json.dumps(overview, ensure_ascii=False, indent=2) + '\n')
+    atomic_write(overview_path, json.dumps(overview, ensure_ascii=False, indent=2) + '\n')
     status = ROOT / 'STATUS.md'
     if status.exists():
         text = status.read_text().split('\n## Kino keyfiyyəti')[0]
@@ -156,7 +156,7 @@ def main():
         for cid, entry, result in results:
             if entry:
                 text += '| ' + entry['name'] + ' | ' + attributes(entry)['group-title'] + ' | ' + str(result.get('width', 0)) + '×' + str(result.get('height', 0)) + ' |\n'
-        status.write_text(text)
+        atomic_write(status, text)
     print(json.dumps(overview['groups'], ensure_ascii=False))
 
 

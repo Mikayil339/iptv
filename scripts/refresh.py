@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import urllib.request
 from urllib.parse import urljoin, urlsplit
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 UA = 'Mozilla/5.0'
@@ -80,7 +81,46 @@ def headers_for(entry):
             prefix = '#EXTVLCOPT:' + key + '='
             if line.startswith(prefix) and line[len(prefix):] != 'No response':
                 headers[header] = line[len(prefix):]
+        # A number of IPTV catalogs use the JSON-style EXTHTTP directive
+        # instead of EXTVLCOPT.  Keep both forms equivalent for probing.
+        if line.startswith('#EXTHTTP:'):
+            try:
+                values = json.loads(line[len('#EXTHTTP:'):])
+                for key, header in [('User-Agent', 'User-Agent'), ('Referer', 'Referer')]:
+                    if values.get(key):
+                        headers[header] = values[key]
+            except (TypeError, ValueError, json.JSONDecodeError):
+                pass
     return headers
+
+
+def atomic_write(path, text):
+    """Write a generated artifact without exposing a partial file to readers."""
+    path = Path(path)
+    fd, temporary = tempfile.mkstemp(prefix=path.name + '.', dir=path.parent)
+    try:
+        with os.fdopen(fd, 'w', encoding='utf-8', newline='\n') as handle:
+            handle.write(text)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
+
+
+def atomic_write_bytes(path, data):
+    path = Path(path)
+    fd, temporary = tempfile.mkstemp(prefix=path.name + '.', dir=path.parent)
+    try:
+        with os.fdopen(fd, 'wb') as handle:
+            handle.write(data)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
 
 
 def probe(entry):
@@ -323,15 +363,15 @@ def main():
         raise RuntimeError('Channel count changed unexpectedly')
     statuses = {item[1]: item[2] for item in results}
     state = {'checked_at_utc': now, 'source_errors': errors, 'channels': statuses}
-    playlist.write_text(render(updated), encoding='utf-8')
+    atomic_write(playlist, render(updated))
     from collections import Counter
     counts = dict(Counter(attributes(entry).get('group-title', '') for entry in updated))
     overview = {'channels': len(updated), 'healthy': sum(info['check']['ok'] for info in statuses.values()),
                 'replaced': sum(info['status'] == 'replaced' for info in statuses.values()),
                 'groups': counts, 'checked_at_utc': now,
                 'required_channels': {cid: any(identity(entry) == cid for entry in updated) for cid in config.get('required_channels', [])}}
-    (ROOT / 'LAST_RUN.json').write_text(json.dumps(overview, ensure_ascii=False, indent=2) + '\n')
-    state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n')
+    atomic_write(ROOT / 'LAST_RUN.json', json.dumps(overview, ensure_ascii=False, indent=2) + '\n')
+    atomic_write(state_path, json.dumps(state, ensure_ascii=False, indent=2) + '\n')
     rows = ['# Yayım vəziyyəti', '', 'Son yoxlama (UTC): ' + now, '',
             '| Ölkə | Kanal | Vəziyyət | Ardıcıl uğursuz yoxlama |', '|---|---|---|---|']
     for chosen, key, info in results:
@@ -339,11 +379,11 @@ def main():
     rows += ['', 'Cari link eyni icrada iki dəfə açılmazsa, işlək alternativ həmin icrada seçilir. Alternativ tapılmasa, kanal saxlanılır.',
              'Yoxlama video fraqmentinin alınmasını təsdiqləyir; uzunmüddətli oynatma, səs və coğrafi əlçatanlıq zəmanəti deyil.',
              '', 'Mənbə xətalarının sayı: ' + str(len(errors))]
-    (ROOT / 'STATUS.md').write_text('\n'.join(rows) + '\n')
+    atomic_write(ROOT / 'STATUS.md', '\n'.join(rows) + '\n')
     summary = f"Channels: {len(updated)}; replacements: {sum(x['status'] == 'replaced' for x in statuses.values())}; failing: {sum(x['failures'] > 0 for x in statuses.values())}"
     print(summary)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
-        Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(summary + '\n')
+        atomic_write(Path(os.environ['GITHUB_STEP_SUMMARY']), summary + '\n')
 
 
 if __name__ == '__main__':
