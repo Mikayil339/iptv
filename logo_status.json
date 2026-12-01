@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T02:45:25+00:00",
+  "checked_at": "2026-12-01T10:59:23+00:00",
   "metadata_error": null,
   "supplemental_error": null,
   "channels": {
@@ -235,7 +235,7 @@
       "path": "logos/abcnews-f9f8e5452f2c.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "abc news australia": {
       "path": "logos/abc-news-australia-39ed3da7a897.png",
@@ -361,7 +361,7 @@
       "path": "logos/brfernsehennord.de-ece4ebdfbe6f.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "brt 1 hd.tr": {
       "path": "logos/brt-1-hd.tr-ae42d2c257d7.png",
@@ -409,7 +409,7 @@
       "path": "logos/cgtndocumentary-5aeb0ea7472d.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "channel news asia": {
       "path": "logos/channel-news-asia-95e68667ead4.png",
@@ -547,7 +547,7 @@
       "path": "logos/film.screen.tr-eaae00b6e3a8.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "finansturktv.tr": {
       "path": "logos/finansturktv.tr-f3a834e9f488.png",
@@ -559,7 +559,7 @@
       "path": "logos/flashhabertv.tr-5b624b4a0490.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "fortunatv.tr": {
       "path": "logos/fortunatv.tr-99c39b722e91.png",
@@ -889,7 +889,7 @@
       "path": "logos/persianaturkiye.fr-eb3d6cfd34b3.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "powerdance.tr": {
       "path": "logos/powerdance.tr-a8105622554d.png",
@@ -991,7 +991,7 @@
       "path": "logos/tabii.tv.tr-ebc8bd934351.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "tbmmtv.tr": {
       "path": "logos/tbmmtv.tr-2a43957af984.png",
@@ -1057,7 +1057,7 @@
       "path": "logos/name-trsozcutv-d9f3d517cda5.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "trace urban": {
       "path": "logos/trace-urban-22e9d25cacbb.png",
@@ -1249,7 +1249,7 @@
       "path": "logos/name-vevopopfast-bd2e6640e20f.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "yoltv.de": {
       "path": "logos/yoltv.de-2b6ae81a8919.png",
@@ -2941,7 +2941,7 @@
       "path": "logos/tvssportsbureau.us-7caa6a50a76d.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "tvsturbo.us": {
       "path": "logos/tvsturbo.us-17d84cecba59.png",
@@ -3049,7 +3049,7 @@
       "path": "logos/samaragis.ru-a071462c7631.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "theexplorers.ru": {
       "path": "logos/theexplorers.ru-7ca13973311c.png",
@@ -3247,31 +3247,31 @@
       "path": "logos/pickleballtv.us-471c347798d6.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "name:knmusictv": {
       "path": "logos/name-knmusictv-bfc252744f92.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "name:musicazerbaijan": {
       "path": "logos/name-musicazerbaijan-67d618f46278.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "name:sonumidtv": {
       "path": "logos/name-sonumidtv-40451ea9c5ae.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "name:zahratv": {
       "path": "logos/name-zahratv-d6eb5beb1258.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "autoplus.ru": {
       "path": "logos/autoplus.ru-c15a2af44ecc.png",
@@ -3403,79 +3403,79 @@
       "path": "logos/name-anewz-5ac971d89b20.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "name:anewztv": {
       "path": "logos/name-anewztv-a8c8d4159d18.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-01T02:45:25+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bridgedance.ru": {
       "path": "logos/bridgedance.ru-b610b88fe271.png",
       "source": "https://bridgemusic.ru/s/img/channels/dance-white.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bridgejazz.ru": {
       "path": "logos/bridgejazz.ru-7f3ebc0e0ace.png",
       "source": "https://bridgemusic.ru/s/img/channels/jazz-white.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bridgerap.ru": {
       "path": "logos/bridgerap.ru-dcb3495a2cfc.png",
       "source": "https://bridgemusic.ru/s/img/channels/rap-logo-dark.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bridgernb.ru": {
       "path": "logos/bridgernb.ru-8531960554c6.png",
       "source": "https://bridgemusic.ru/s/img/channels/rnb-logo-dark.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bridgesoul.ru": {
       "path": "logos/bridgesoul.ru-9caf1a29cb35.png",
       "source": "https://bridgemusic.ru/s/img/channels/soul-logo-dark.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bridgesymphony.ru": {
       "path": "logos/bridgesymphony.ru-20e8bc321ea5.png",
       "source": "https://bridgemusic.ru/s/img/channels/symphony-white.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bridgevostok.ru": {
       "path": "logos/bridgevostok.ru-92c94d6d1763.png",
       "source": "https://bridgemusic.ru/s/img/channels/vostok-white.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "channel4.ru": {
       "path": "logos/channel4.ru-74a11bab7b75.png",
       "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/Channel4_logo.jpg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "minidisco.ru": {
       "path": "logos/minidisco.ru-4744ddaaba75.png",
       "source": "https://bridgemusic.ru/s/img/channels/mini-disco-logo.png",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "verba.ru": {
       "path": "logos/verba.ru-b87b66de0eaa.png",
       "source": "https://bridgemusic.ru/s/img/channels/verba-white.svg",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "nflnetwork.us": {
       "path": "logos/nflnetwork.us-f1c60d5393f1.png",
       "source": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
       "fallback": false,
-      "checked_at": "2026-11-24T06:06:03+00:00"
+      "checked_at": "2026-12-01T10:59:23+00:00"
     },
     "bikanal.tr": {
       "path": "logos/bikanal.tr-ca60c49341c6.png",
@@ -3566,6 +3566,108 @@
       "source": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
       "fallback": false,
       "checked_at": "2026-12-01T02:45:25+00:00"
+    },
+    "fbtv.tr": {
+      "path": "logos/fbtv.tr-9d24a2c90cd3.png",
+      "source": "https://i.imgur.com/qBVqtYd.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "555.ru": {
+      "path": "logos/555.ru-291d060e10b6.png",
+      "source": "https://i.imgur.com/JQZkxeA.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "firstmusicchannelrussia.by": {
+      "path": "logos/firstmusicchannelrussia.by-e578c71334b6.png",
+      "source": "https://i.imgur.com/rEo7nR1.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "home4k.ru": {
+      "path": "logos/home4k.ru-b15fb4c67938.png",
+      "source": "https://i.imgur.com/3UXk7JR.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "kuban24.ru": {
+      "path": "logos/kuban24.ru-1c3eb90ccc08.png",
+      "source": "https://www.cableman.ru/sites/default/files/2022-03-23_02-09-35.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "surgut24.ru": {
+      "path": "logos/surgut24.ru-c6a4b484c7ad.png",
+      "source": "https://i.imgur.com/OxvqXMt.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "teledom.ru": {
+      "path": "logos/teledom.ru-be3135e3278d.png",
+      "source": "https://i.imgur.com/071JRrb.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "volga.ru": {
+      "path": "logos/volga.ru-db21dff27c48.png",
+      "source": "https://i.imgur.com/xHs1pr1.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "balacantv.az": {
+      "path": "logos/balacantv.az-32a4e670b1bf.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "ftv.az": {
+      "path": "logos/ftv.az-2c0806c6104a.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "kanal65music.az": {
+      "path": "logos/kanal65music.az-660862f76ae4.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "nowmusicaz.az": {
+      "path": "logos/nowmusicaz.az-aa7f3ecf5a11.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "sestv.az": {
+      "path": "logos/sestv.az-28761dd9d250.png",
+      "source": "https://static-media.streema.com/media/cache/3e/fb/3efb133741549123233a38b37113c293.jpg",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "shirvantv.az": {
+      "path": "logos/shirvantv.az-bb8497434248.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "showplustv.az": {
+      "path": "logos/showplustv.az-c48dc6f3786a.png",
+      "source": "https://i.imgur.com/Je2DGSG.jpg",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "ulduzmusicaz.az": {
+      "path": "logos/ulduzmusicaz.az-7471744a81f3.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-01T10:59:23+00:00"
+    },
+    "name:trtmuzik": {
+      "path": "logos/name-trtmuzik-59fd1fa2d0f2.png",
+      "source": "https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-muzik-tr.png",
+      "fallback": false,
+      "checked_at": "2026-12-01T10:59:23+00:00"
     }
   }
 }

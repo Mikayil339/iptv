@@ -8,17 +8,27 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.52
+        "seconds": 0.7,
+        "resolution_verified": false
       }
     },
     "domkino.ru": {
       "name": "Dom kino (1080p)",
       "group": "1080p Russian Movies",
       "check": {
-        "ok": true,
         "height": 1080,
-        "seconds": 2.79,
         "width": 1920,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 4.22,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": false,
+        "seconds": 6.33,
         "resolution_verified": true
       }
     },
@@ -29,7 +39,8 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.43
+        "seconds": 0.29,
+        "resolution_verified": false
       }
     },
     "evrokino.ru": {
@@ -39,17 +50,27 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.46
+        "seconds": 0.48,
+        "resolution_verified": false
       }
     },
     "film.screen.tr": {
       "name": "Film Screen HD (1080p)",
       "group": "Türk Filmləri və Dublyaj",
       "check": {
-        "ok": true,
         "height": 1080,
-        "seconds": 1.08,
         "width": 1920,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 3.93,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": true,
+        "seconds": 5.0,
         "resolution_verified": true
       }
     },
@@ -57,10 +78,19 @@
       "name": "Kinopremyera (1080p)",
       "group": "1080p Russian Movies",
       "check": {
-        "ok": true,
         "height": 1080,
-        "seconds": 2.76,
         "width": 1920,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 4.44,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": false,
+        "seconds": 6.54,
         "resolution_verified": true
       }
     },
@@ -71,7 +101,8 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.47
+        "seconds": 0.48,
+        "resolution_verified": false
       }
     },
     "mosfilmgoldcollection.ru": {
@@ -81,7 +112,8 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.7
+        "seconds": 0.53,
+        "resolution_verified": false
       }
     },
     "nashemuzhskoe.ru": {
@@ -91,17 +123,27 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.42
+        "seconds": 0.29,
+        "resolution_verified": false
       }
     },
     "nashenovoekino.ru": {
       "name": "Nashe Novoe Kino (1080p)",
       "group": "1080p Russian Movies",
       "check": {
-        "ok": true,
         "height": 1080,
-        "seconds": 2.8,
         "width": 1920,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 4.18,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": false,
+        "seconds": 6.26,
         "resolution_verified": true
       }
     },
@@ -109,10 +151,19 @@
       "name": "Pobeda / Победа (576p)",
       "group": "Rusiya",
       "check": {
-        "ok": true,
         "height": 576,
-        "seconds": 2.05,
         "width": 1024,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 13.11,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": true,
+        "seconds": 15.96,
         "resolution_verified": true
       }
     },
@@ -120,10 +171,19 @@
       "name": "Rodnoe Kino (1080p)",
       "group": "1080p Russian Movies",
       "check": {
-        "ok": true,
         "height": 1080,
-        "seconds": 2.82,
         "width": 1920,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 4.47,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": false,
+        "seconds": 6.57,
         "resolution_verified": true
       }
     },
@@ -152,7 +212,8 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.43
+        "seconds": 0.31,
+        "resolution_verified": false
       }
     },
     "startair.ru": {
@@ -162,7 +223,8 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.46
+        "seconds": 0.48,
+        "resolution_verified": false
       }
     },
     "startworld.ru": {
@@ -172,17 +234,27 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.69
+        "seconds": 0.56,
+        "resolution_verified": false
       }
     },
     "tivi6.tr": {
       "name": "Tivi 6 (720p)",
       "group": "Türk Filmləri və Dublyaj",
       "check": {
-        "ok": true,
         "height": 720,
-        "seconds": 3.36,
         "width": 1280,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 4.9,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": false,
+        "seconds": 8.75,
         "resolution_verified": true
       }
     },
@@ -199,10 +271,19 @@
       "name": "viju TV1000 russkoe (1080p)",
       "group": "1080p Russian Movies",
       "check": {
-        "ok": true,
         "height": 1080,
-        "seconds": 2.79,
         "width": 1920,
+        "video_codecs": [
+          "h264"
+        ],
+        "audio_codecs": [
+          "aac"
+        ],
+        "probe_seconds": 4.23,
+        "ok": true,
+        "ad_markers": false,
+        "custom_headers": false,
+        "seconds": 6.33,
         "resolution_verified": true
       }
     }
