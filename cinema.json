@@ -48,6 +48,12 @@
       "country": "Rusiya",
       "min_height": 1,
       "ids": ["Muzhskoekino.ru", "Kinomix.ru"]
+    },
+    {
+      "group": "Horror",
+      "country": "Rusiya",
+      "min_height": 1,
+      "ids": ["Kinouzhas.ru"]
     }
   ],
   "sources": [
