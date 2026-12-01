@@ -242,7 +242,24 @@ def main():
             catalog = build_catalog(json.loads(channel_data), json.loads(feed_data), config['sports_languages'])
         except Exception as error:
             errors.append({'source': 'sports metadata', 'error': str(error)[:160]})
-    for source in config['playlists']:
+    priority_ids = {
+        'russia1.ru', 'ntv.ru', 'channelone.ru', 'rentv.ru', 'channel5.ru',
+        'domashniy.ru', 'tnt.ru', 'sts.ru', 'tvcentr.ru', 'carousel.ru',
+        'zvezda.ru', 'tv3.ru', 'mir.ru', 'russia24.ru', 'friday.ru',
+        'matchtv.ru', 'mosfilmgoldcollection.ru', 'pobeda.ru', 'russiak.ru', 'solnce.ru',
+        'otr.ru', 'domkino.ru', 'muztv.ru', 'che.ru', 'u.ru',
+        'solovyovlive.ru', 'tnt4.ru', 'subbota.ru', 'mult.ru', '2x2.ru',
+        'stslove.ru', 'rutv.ru', 'vijutv1000.ru', 'vijutv1000russkoe.ru', 'vijutv1000action.ru',
+        'kinotv.ru', 'kinopremyera.ru', 'kinohit.ru', 'rodnoekino.ru', 'nashenovoekino.ru',
+        'kinomix.ru', 'muzhskoekino.ru', 'indiyskoyekino.ru', 'illusionplus.ru', 'tv21.ru',
+        'kinouzhas.ru', 'nst.ru', 'drive.ru', 'matchfootball1.ru', 'matchpremier.ru',
+    }
+    priority_source = {
+        'group': 'Rusiya',
+        'url': 'https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u',
+        'only_ids': priority_ids,
+    }
+    for source in [*config['playlists'], priority_source]:
         try:
             raw, _ = fetch(source['url'])
             for entry in parse(raw.decode('utf-8-sig')):
@@ -306,20 +323,27 @@ def main():
         for candidate in candidates:
             match = re.search(r'(\d{3,4})p', candidate['name'] + ' ' + candidate['url'])
             quality = int(match[1]) if match else (720 if '@HD' in candidate['attrs'] else 0)
-            if quality == 0 or quality >= 720 or identity(candidate) in sports_ids:
+            if quality == 0 or quality >= 720 or identity(candidate) in sports_ids or key[1] in priority_ids:
                 eligible.append((quality, candidate))
         if eligible:
             eligible.sort(key=lambda item: item[0], reverse=True)
-            additions.append((key, [item[1] for item in eligible[:3]]))
+            if key[1] in priority_ids:
+                candidates_by_source = {}
+                for _, candidate in eligible:
+                    source_key = candidate['url'], tuple(candidate.get('options', []))
+                    candidates_by_source.setdefault(source_key, candidate)
+                additions.append((key, list(candidates_by_source.values())[:12]))
+            else:
+                additions.append((key, [item[1] for item in eligible[:3]]))
     def discover(item):
-        _, candidates = item
+        key, candidates = item
         valid = []
         for candidate in candidates:
             result = probe(candidate)
             if result['ok']:
                 match = re.search(r'(\d{3,4})p', candidate['name'])
                 height = result.get('height') or (int(match[1]) if match else 0)
-                if height >= 720 or identity(candidate) in sports_ids:
+                if height >= 720 or identity(candidate) in sports_ids or key[1] in priority_ids:
                     valid.append((height, result.get('seconds', 99), candidate))
         if not valid:
             return None
