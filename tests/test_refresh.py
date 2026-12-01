@@ -24,7 +24,18 @@ class Tests(unittest.TestCase):
   with patch.object(r,'fetch',return_value=(b'<html>error</html>',self.e['url'])):self.assertFalse(r.probe(self.e)['ok'])
  def test_nested_hls_segment(self):
   with patch.object(r,'fetch',side_effect=[(b'#EXTM3U\n#EXT-X-STREAM-INF:RESOLUTION=1280x720\nchild.m3u8\n',self.e['url']),(b'#EXTM3U\n#EXTINF:4,\nsegment.ts\n','https://example.org/child.m3u8'),(b'G'*188,'https://example.org/segment.ts')]):
-   x=r.probe(self.e);self.assertTrue(x['ok']);self.assertEqual(x['height'],720)
+   with patch.object(r,'inspect_media',return_value={'height':720}):
+    x=r.probe(self.e);self.assertTrue(x['ok']);self.assertEqual(x['height'],720)
+ def test_manifest_with_ads_is_lower_priority(self):
+  media = {'height': 720, 'video_codecs': ['h264'], 'audio_codecs': ['aac']}
+  manifest = b'#EXTM3U\n#EXT-X-CUE-OUT:30\n#EXTINF:4,\nsegment.ts\n'
+  with patch.object(r, 'fetch', side_effect=[(manifest, self.e['url']), (b'G'*188, self.e['url'])]), patch.object(r, 'inspect_media', return_value=media):
+   flagged = r.probe(self.e)
+  self.assertTrue(flagged['ad_markers'])
+  self.assertGreater(r.playback_rank({**flagged, 'ad_markers': False}), r.playback_rank(flagged))
+ def test_probe_rejects_bytes_when_decode_fails(self):
+  with patch.object(r, 'fetch', return_value=(b'invalid media', self.e['url'])), patch.object(r, 'inspect_media', side_effect=ValueError('No video')):
+   self.assertFalse(r.probe(self.e)['ok'])
  def test_source_outage_keeps_all_channels(self):
   with tempfile.TemporaryDirectory() as d:
    p=Path(d);(p/'playlist.m3u8').write_text(r.render([self.e]));(p/'sources.json').write_text('{"playlists":[]}')
