@@ -8,28 +8,17 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.7,
+        "seconds": 0.56,
         "resolution_verified": false
       }
     },
     "domkino.ru": {
       "name": "Dom kino (1080p)",
-      "group": "1080p Russian Movies",
+      "group": "Rusiya",
       "check": {
-        "height": 1080,
-        "width": 1920,
-        "video_codecs": [
-          "h264"
-        ],
-        "audio_codecs": [
-          "aac"
-        ],
-        "probe_seconds": 5.52,
-        "ok": true,
-        "ad_markers": false,
-        "custom_headers": false,
-        "seconds": 8.31,
-        "resolution_verified": true
+        "ok": false,
+        "error": "Source shows Cinerama advertising instead of the channel",
+        "resolution_verified": false
       }
     },
     "domkinopremium.ru": {
@@ -39,7 +28,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.35,
+        "seconds": 0.28,
         "resolution_verified": false
       }
     },
@@ -50,7 +39,7 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.49,
+        "seconds": 0.48,
         "resolution_verified": false
       }
     },
@@ -66,11 +55,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 3.88,
+        "probe_seconds": 3.74,
         "ok": true,
         "ad_markers": false,
         "custom_headers": true,
-        "seconds": 4.54,
+        "seconds": 4.26,
         "resolution_verified": true
       }
     },
@@ -87,32 +76,21 @@
           "ac3",
           "mp2"
         ],
-        "probe_seconds": 4.57,
+        "probe_seconds": 3.12,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 5.62,
+        "seconds": 4.89,
         "resolution_verified": true
       }
     },
     "kinopremyera.ru": {
       "name": "Kinopremyera (1080p)",
-      "group": "1080p Russian Movies",
+      "group": "Rusiya",
       "check": {
-        "height": 1080,
-        "width": 1920,
-        "video_codecs": [
-          "h264"
-        ],
-        "audio_codecs": [
-          "aac"
-        ],
-        "probe_seconds": 5.54,
-        "ok": true,
-        "ad_markers": false,
-        "custom_headers": false,
-        "seconds": 8.34,
-        "resolution_verified": true
+        "ok": false,
+        "error": "Source shows Cinerama advertising instead of the channel",
+        "resolution_verified": false
       }
     },
     "kinotv.ru": {
@@ -122,7 +100,7 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.49,
+        "seconds": 0.48,
         "resolution_verified": false
       }
     },
@@ -133,7 +111,7 @@
         "ok": false,
         "error": "<urlopen error timed out>",
         "height": 0,
-        "seconds": 12.18,
+        "seconds": 12.01,
         "resolution_verified": false
       }
     },
@@ -144,7 +122,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 1.31,
+        "seconds": 1.02,
         "resolution_verified": false
       }
     },
@@ -164,27 +142,36 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.35,
+        "seconds": 0.28,
         "resolution_verified": false
       }
     },
     "nashenovoekino.ru": {
       "name": "Nashe Novoe Kino (1080p)",
-      "group": "1080p Russian Movies",
+      "group": "Rusiya",
       "check": {
-        "height": 1080,
-        "width": 1920,
+        "ok": false,
+        "error": "Source shows Cinerama advertising instead of the channel",
+        "resolution_verified": false
+      }
+    },
+    "nst.ru": {
+      "name": "NST (576p)",
+      "group": "Horror",
+      "check": {
+        "height": 576,
+        "width": 720,
         "video_codecs": [
-          "h264"
+          "mpeg2video"
         ],
         "audio_codecs": [
-          "aac"
+          "mp2"
         ],
-        "probe_seconds": 5.76,
+        "probe_seconds": 6.83,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 8.59,
+        "seconds": 10.37,
         "resolution_verified": true
       }
     },
@@ -200,32 +187,21 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 10.25,
+        "probe_seconds": 12.33,
         "ok": true,
         "ad_markers": false,
         "custom_headers": true,
-        "seconds": 12.34,
+        "seconds": 14.94,
         "resolution_verified": true
       }
     },
     "rodnoekino.ru": {
       "name": "Rodnoe Kino (1080p)",
-      "group": "1080p Russian Movies",
+      "group": "Rusiya",
       "check": {
-        "height": 1080,
-        "width": 1920,
-        "video_codecs": [
-          "h264"
-        ],
-        "audio_codecs": [
-          "aac"
-        ],
-        "probe_seconds": 5.49,
-        "ok": true,
-        "ad_markers": false,
-        "custom_headers": false,
-        "seconds": 8.29,
-        "resolution_verified": true
+        "ok": false,
+        "error": "Source shows Cinerama advertising instead of the channel",
+        "resolution_verified": false
       }
     },
     "russkiybestseller.ru": {
@@ -253,7 +229,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.36,
+        "seconds": 0.29,
         "resolution_verified": false
       }
     },
@@ -264,7 +240,7 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.49,
+        "seconds": 0.48,
         "resolution_verified": false
       }
     },
@@ -275,7 +251,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.94,
+        "seconds": 1.01,
         "resolution_verified": false
       }
     },
@@ -291,11 +267,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 4.8,
+        "probe_seconds": 5.22,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 7.83,
+        "seconds": 8.2,
         "resolution_verified": true
       }
     },
@@ -310,22 +286,11 @@
     },
     "vijutv1000russkoe.ru": {
       "name": "viju TV1000 russkoe (1080p)",
-      "group": "1080p Russian Movies",
+      "group": "Rusiya",
       "check": {
-        "height": 1080,
-        "width": 1920,
-        "video_codecs": [
-          "h264"
-        ],
-        "audio_codecs": [
-          "aac"
-        ],
-        "probe_seconds": 5.5,
-        "ok": true,
-        "ad_markers": false,
-        "custom_headers": false,
-        "seconds": 8.28,
-        "resolution_verified": true
+        "ok": false,
+        "error": "Source shows Cinerama advertising instead of the channel",
+        "resolution_verified": false
       }
     }
   }

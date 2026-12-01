@@ -1,0 +1,4 @@
+#EXTM3U
+#PLAYLIST:Azərbaycan • Türkiyə • Rusiya
+#EXTINF:-1 tvg-id="NST.ru@SD" source-group="Rusiya" group-title="Horror" tvg-logo="https://raw.githubusercontent.com/Mikayil339/iptv/main/logos/nst.ru-be6aa2dec8d8.png",NST (576p)
+https://vod.tuva.ru/nst/index.m3u8
