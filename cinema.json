@@ -42,6 +42,12 @@
         "SinemaTV1001.tr",
         "SinemaTVComedy.tr"
       ]
+    },
+    {
+      "group": "Rusiya",
+      "country": "Rusiya",
+      "min_height": 1,
+      "ids": ["Muzhskoekino.ru", "Kinomix.ru"]
     }
   ],
   "sources": [
