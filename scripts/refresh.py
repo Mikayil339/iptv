@@ -259,6 +259,22 @@ def main():
         'url': 'https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u',
         'only_ids': priority_ids,
     }
+    turkish_priority_ids = {
+        'trt1.tr', 'trt2.tr', 'trtspor.tr', 'trtsporyildiz.tr', 'trtbelgesel.tr',
+        'kanal7.tr', 'kanalb.tr', 'ulketv.tr', 'tvnet.tr', 'turkhabertv.tr',
+        'caytv.tr', 'altastv.tr', 'alanyapostatv.tr', 'atvalanya.tr', 'atvavrupa.tr',
+        'kanal3.tr', 'kanal32.tr', 'kanal33.tr', 'kanal34.tr', 'linetv.tr',
+        'tv42.tr', 'tv52.tr', 'etvmanisa.tr', 'iceltv.tr', 'guneydogutv.tr',
+        'tjktv.tr', 'tjktv2.tr', 'trtebailkokul.tr', 'trtebalise.tr',
+    }
+    priority_ids.update({
+        'spas.ru', 'moskvadoveriye.ru', 'enisey.ru', 'tvk.ru', 'afontovo.ru',
+        'channel8novosibirsk.ru', 'channel4.ru', 'volgograd24.ru', 'nizhniynovgorod24.ru',
+        'guberniasamara.ru', 'nikatv.ru', 'vetta24.ru', 'gorodskoytelekanal.ru',
+        'astrahanrutv.ru', 'telplus.ru', 'channel16.ru', 'shchyolkovskoetv.ru',
+        'tamyr.ru', 'soyuz.ru', 'tnvplanet.ru',
+    })
+    priority_ids.update(turkish_priority_ids)
     for source in [*config['playlists'], priority_source]:
         try:
             raw, _ = fetch(source['url'])
