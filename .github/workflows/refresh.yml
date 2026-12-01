@@ -30,12 +30,12 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Test updater and logos
         run: python -m unittest discover -s tests -v
+      - name: Install FFprobe
+        run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
       - name: Discover and verify channels
         run: python scripts/refresh.py
       - name: Verify decoded cinema resolution and update movie groups
-        run: |
-          command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
-          python scripts/refresh_cinema.py
+        run: python scripts/refresh_cinema.py
       - name: Cache and repair channel logos
         env:
           GH_TOKEN: ${{ github.token }}
