@@ -43,12 +43,23 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/update_logos.py
       - name: Hide unavailable channels from the TV playlist
-        run: python scripts/playlist_visibility.py publish
+        run: |
+          python scripts/playlist_visibility.py publish
+          PYTHONPATH=scripts python - <<'PY'
+          from pathlib import Path
+          from playlist_visibility import split_playlist, read_entry
+          from refresh import attributes
+
+          header, blocks = split_playlist(Path('playlist.m3u8').read_text(encoding='utf-8'))
+          horror = [block for block in blocks if attributes(read_entry(block)).get('group-title') == 'Horror']
+          Path('horror.m3u8').write_text(header + ''.join(horror), encoding='utf-8')
+          print(f'Horror playlist: {len(horror)} verified channels')
+          PY
       - name: Publish playlist and health reports to GitHub
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add playlist.m3u8 sources.json health.json STATUS.md LAST_RUN.json logo_status.json cinema_status.json logos
+          git add playlist.m3u8 horror.m3u8 sources.json health.json STATUS.md LAST_RUN.json logo_status.json cinema_status.json logos
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh IPTV streams, sports channels and logos'
             git push
