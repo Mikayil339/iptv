@@ -20,6 +20,10 @@ Loqolar PNG formatında `logos/` qovluğuna yüklənir və həmin GitHub hesabı
 
 [Vəziyyət](STATUS.md) · [Son nəticə](LAST_RUN.json) · [Avtomatik icralar](https://github.com/Mikayil339/iptv/actions/workflows/refresh.yml)
 
+## TV uyğunluğu
+
+Kanal yoxlaması üçün FFprobe tələb olunur. Yoxlama video və elan edilən səsin ilk dekodlanan kadrlarını, kodekləri və yoxlama müddətini qeyd edir. Ehtiyat mənbələr arasında H.264/AAC, reklam markerinin və xüsusi HTTP başlıqlarının olmaması, sonra daha qısa yoxlama müddəti üstünlük sayılır. Yoxlama müddəti TV-də ölçülən açılış vaxtından fərqlənə bilər. HLS-də reklam markeri görünməsə də yayımda reklam ola bilər.
+
 ## Lokal icra
 
 ```sh
