@@ -137,6 +137,9 @@ def playback_rank(result):
 
 def probe(entry):
     """Require a media segment, not merely HTTP 200 or a master manifest."""
+    host = (urlsplit(entry['url']).hostname or '').casefold()
+    if identity(entry) == 'indiyskoyekino.ru' and (host == 'cinerama.uz' or host.endswith('.cinerama.uz')):
+        return {'ok': False, 'error': 'Source shows Cinerama advertising instead of the channel'}
     started = time.monotonic()
     url, height = entry['url'], 0
     headers = headers_for(entry)
