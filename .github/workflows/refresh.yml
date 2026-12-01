@@ -33,13 +33,17 @@ jobs:
       - name: Install FFprobe
         run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
       - name: Discover and verify channels
-        run: python scripts/refresh.py
+        run: |
+          python scripts/playlist_visibility.py restore
+          python scripts/refresh.py
       - name: Verify decoded cinema resolution and update movie groups
         run: python scripts/refresh_cinema.py
       - name: Cache and repair channel logos
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/update_logos.py
+      - name: Hide unavailable channels from the TV playlist
+        run: python scripts/playlist_visibility.py publish
       - name: Publish playlist and health reports to GitHub
         run: |
           git config user.name 'github-actions[bot]'
