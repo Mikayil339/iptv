@@ -2,6 +2,7 @@
 import concurrent.futures as futures
 import datetime as dt
 import time
+import subprocess
 import json
 import os
 from pathlib import Path
@@ -65,6 +66,10 @@ def country(entry):
     return attrs.get('source-group', attrs.get('group-title', ''))
 
 
+def health_key(entry):
+    return country(entry) + ':' + identity(entry)
+
+
 def fetch(url, headers=None, limit=4_000_000):
     if urlsplit(url).scheme not in ('http', 'https'):
         raise ValueError('Unsupported URL scheme')
@@ -83,20 +88,67 @@ def headers_for(entry):
     return headers
 
 
+def inspect_media(entry):
+    """Inspect the published URL with FFmpeg, including the first usable video frame."""
+    headers = headers_for(entry)
+    args = ['ffprobe', '-v', 'error', '-rw_timeout', '6000000',
+            '-analyzeduration', '3000000', '-probesize', '3000000',
+            '-user_agent', headers.get('User-Agent', UA)]
+    if headers.get('Referer'):
+        args.extend(['-referer', headers['Referer']])
+    args.extend(['-protocol_whitelist', 'http,https,tcp,tls,crypto',
+                 '-read_intervals', '%+#120', '-show_frames', '-show_streams',
+                 '-show_entries',
+                 'stream=codec_type,codec_name,width,height:frame=media_type',
+                 '-of', 'json', '-i', entry['url']])
+    started = time.monotonic()
+    try:
+        completed = subprocess.run(args, capture_output=True, check=True, timeout=18)
+        data = json.loads(completed.stdout)
+    except (subprocess.SubprocessError, ValueError, OSError) as error:
+        raise ValueError('FFprobe media check failed: ' + type(error).__name__) from error
+    frames = {frame.get('media_type') for frame in data.get('frames', [])}
+    tracks = data.get('streams', [])
+    video = [track for track in tracks if track.get('codec_type') == 'video']
+    audio = [track for track in tracks if track.get('codec_type') == 'audio']
+    if not video or 'video' not in frames or (audio and 'audio' not in frames):
+        raise ValueError('Video or advertised audio could not be decoded')
+    return {
+        'height': max(track.get('height', 0) for track in video),
+        'width': max(track.get('width', 0) for track in video),
+        'video_codecs': sorted({track.get('codec_name', 'unknown') for track in video}),
+        'audio_codecs': sorted({track.get('codec_name', 'unknown') for track in audio}),
+        'probe_seconds': round(time.monotonic() - started, 2),
+    }
+
+
+def playback_rank(result):
+    """Prefer portable codecs and sources without ad markers or player-specific headers."""
+    video = result.get('video_codecs')
+    audio = result.get('audio_codecs', [])
+    return (
+        video == ['h264'] and audio == ['aac'],
+        not result.get('ad_markers'),
+        not result.get('custom_headers'),
+        result.get('seconds', 99) <= 6,
+    )
+
+
+
 def probe(entry):
     """Require a media segment, not merely HTTP 200 or a master manifest."""
     started = time.monotonic()
     url, height = entry['url'], 0
     headers = headers_for(entry)
+    ad_markers = False
     try:
         for depth in range(4):
             raw, final_url = fetch(url, headers, 1_000_000)
             if not raw.lstrip().startswith(b'#EXTM3U'):
-                if depth and raw and not raw.lstrip().lower().startswith((b'<', b'{')):
-                    return {'ok': True, 'height': height, 'seconds': round(time.monotonic() - started, 2)}
-                raise ValueError('Not HLS/media data')
+                break
             text = raw.decode('utf-8-sig')
             lines = [line.strip() for line in text.splitlines() if line.strip()]
+            ad_markers |= bool(re.search(r'(?im)^#EXT(?:-X-CUE-OUT|-X-SCTE35|-OATCLS-SCTE35)|^#EXT-X-DATERANGE:.*(?:SCTE35|INTERSTITIAL)', text))
             variants = []
             for i, line in enumerate(lines[:-1]):
                 if line.startswith('#EXT-X-STREAM-INF:') and not lines[i + 1].startswith('#'):
@@ -125,8 +177,12 @@ def probe(entry):
             raw, _ = fetch(urljoin(final_url, segments[-1]), headers, 4096)
             if not raw or raw.lstrip().lower().startswith((b'<', b'{', b'#extm3u')):
                 raise ValueError('Invalid media segment response')
-            return {'ok': True, 'height': height, 'seconds': round(time.monotonic() - started, 2)}
-        raise ValueError('Too many nested manifests')
+            break
+        else:
+            raise ValueError('Too many nested manifests')
+        media = inspect_media(entry)
+        return {**media, 'ok': True, 'ad_markers': ad_markers,
+                'custom_headers': bool(headers), 'seconds': round(time.monotonic() - started, 2)}
     except Exception as error:
         return {'ok': False, 'error': str(error)[:160], 'height': height, 'seconds': round(time.monotonic() - started, 2)}
 
@@ -162,16 +218,16 @@ def render(entries):
 
 
 def main():
-    config = json.loads((ROOT / 'sources.json').read_text())
+    config = json.loads((ROOT / 'sources.json').read_text(encoding='utf-8'))
     playlist = ROOT / 'playlist.m3u8'
-    original_text = playlist.read_text()
+    original_text = playlist.read_text(encoding='utf-8')
     current = parse(original_text)
     if len(current) != sum(line.startswith('#EXTINF:') for line in original_text.splitlines()):
         raise RuntimeError('Invalid local channel metadata; refusing to drop entries')
     if not current:
         raise RuntimeError('Refusing to overwrite an empty/invalid playlist')
     state_path = ROOT / 'health.json'
-    state = json.loads(state_path.read_text()) if state_path.exists() else {}
+    state = json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else {}
     pool = {}
     errors = []
     catalog = None
@@ -283,8 +339,10 @@ def main():
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     previous = state.get('channels', {})
     def process(entry):
-        key = attributes(entry).get('group-title', '') + ':' + identity(entry)
-        prior = previous.get(key, {})
+        key = health_key(entry)
+        legacy_key = attributes(entry).get('group-title', '') + ':' + identity(entry)
+        legacy = previous.get(legacy_key, {})
+        prior = previous.get(key, legacy if legacy.get('url') == entry['url'] else {})
         # Reset failures when a human changed the stream URL.
         count = prior.get('failures', 0) if prior.get('url') == entry['url'] else 0
         alternatives, seen = [], {(entry['url'], tuple(entry.get('options', [])))}
@@ -299,21 +357,21 @@ def main():
             return int(match[1]) if match else 0
         alternatives.sort(key=quality, reverse=True)
         result = probe(entry)
-        if result['ok'] and (result.get('height', 0) < 720 or result.get('seconds', 0) > 6):
+        chosen, failures, status, result = select(entry, result, alternatives, count, checker=probe)
+        if status in ('ok', 'ok_after_retry') and not all(playback_rank(result)):
             for alternative in alternatives[:2]:
                 candidate = clean_candidate(alternative, entry)
                 candidate_result = probe(candidate)
-                if candidate_result['ok'] and candidate_result.get('height', 0) >= 720 and (result.get('height', 0) < 720 or candidate_result.get('seconds', 99) < result.get('seconds', 0)):
-                    entry, result = candidate, candidate_result
-                    break
-        chosen, failures, status, result = select(entry, result, alternatives, count, checker=probe)
+                if candidate_result['ok'] and playback_rank(candidate_result) > playback_rank(result):
+                    chosen, result, status = candidate, candidate_result, 'replaced'
+
         if result.get('ok') and result.get('height'):
             height = result['height']
             chosen = dict(chosen)
             chosen['name'] = re.sub(r'\(\d{3,4}p\)', '(' + str(height) + 'p)', chosen['name'])
         cached = [clean_candidate(c, entry) for c in alternatives if c['url'] != chosen['url']][:12]
         if chosen['url'] != entry['url']:
-            cached.append(entry)
+            cached.insert(0, entry)
         return chosen, key, {'name': entry['name'], 'url': chosen['url'], 'failures': failures,
                             'status': status, 'check': result, 'backups': cached[:12]}
     with futures.ThreadPoolExecutor(max_workers=16) as executor:
@@ -326,12 +384,12 @@ def main():
     playlist.write_text(render(updated), encoding='utf-8')
     from collections import Counter
     counts = dict(Counter(attributes(entry).get('group-title', '') for entry in updated))
-    overview = {'channels': len(updated), 'healthy': sum(info['check']['ok'] for info in statuses.values()),
-                'replaced': sum(info['status'] == 'replaced' for info in statuses.values()),
+    overview = {'channels': len(updated), 'healthy': sum(info['check']['ok'] for _, _, info in results),
+                'replaced': sum(info['status'] == 'replaced' for _, _, info in results),
                 'groups': counts, 'checked_at_utc': now,
                 'required_channels': {cid: any(identity(entry) == cid for entry in updated) for cid in config.get('required_channels', [])}}
-    (ROOT / 'LAST_RUN.json').write_text(json.dumps(overview, ensure_ascii=False, indent=2) + '\n')
-    state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n')
+    (ROOT / 'LAST_RUN.json').write_text(json.dumps(overview, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     rows = ['# Yayım vəziyyəti', '', 'Son yoxlama (UTC): ' + now, '',
             '| Ölkə | Kanal | Vəziyyət | Ardıcıl uğursuz yoxlama |', '|---|---|---|---|']
     for chosen, key, info in results:
@@ -339,11 +397,11 @@ def main():
     rows += ['', 'Cari link eyni icrada iki dəfə açılmazsa, işlək alternativ həmin icrada seçilir. Alternativ tapılmasa, kanal saxlanılır.',
              'Yoxlama video fraqmentinin alınmasını təsdiqləyir; uzunmüddətli oynatma, səs və coğrafi əlçatanlıq zəmanəti deyil.',
              '', 'Mənbə xətalarının sayı: ' + str(len(errors))]
-    (ROOT / 'STATUS.md').write_text('\n'.join(rows) + '\n')
+    (ROOT / 'STATUS.md').write_text('\n'.join(rows) + '\n', encoding='utf-8')
     summary = f"Channels: {len(updated)}; replacements: {sum(x['status'] == 'replaced' for x in statuses.values())}; failing: {sum(x['failures'] > 0 for x in statuses.values())}"
     print(summary)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
-        Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(summary + '\n')
+        Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(summary + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':
