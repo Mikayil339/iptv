@@ -2,3 +2,5 @@
 #PLAYLIST:Azərbaycan • Türkiyə • Rusiya
 #EXTINF:-1 tvg-id="NST.ru@SD" source-group="Rusiya" group-title="Horror" tvg-logo="https://raw.githubusercontent.com/Mikayil339/iptv/main/logos/nst.ru-be6aa2dec8d8.png",NST (576p)
 https://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-id="Kinouzhas.ru@SD" source-group="Rusiya" group-title="Horror" tvg-logo="https://raw.githubusercontent.com/Mikayil339/iptv/main/logos/kinouzhas.ru-6258aa5d76e9.png",Kinouzhas (576p)
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
