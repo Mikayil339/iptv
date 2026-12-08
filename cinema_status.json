@@ -13,11 +13,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 4.74,
+        "probe_seconds": 3.46,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 6.88,
+        "seconds": 5.18,
         "resolution_verified": true
       }
     },
@@ -33,11 +33,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 5.21,
+        "probe_seconds": 2.38,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 6.51,
+        "seconds": 3.77,
         "resolution_verified": true
       }
     },
@@ -48,7 +48,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.34,
+        "seconds": 0.43,
         "resolution_verified": false
       }
     },
@@ -59,7 +59,7 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.51,
+        "seconds": 0.48,
         "resolution_verified": false
       }
     },
@@ -75,11 +75,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 4.94,
+        "probe_seconds": 7.33,
         "ok": true,
         "ad_markers": false,
         "custom_headers": true,
-        "seconds": 6.03,
+        "seconds": 9.03,
         "resolution_verified": true
       }
     },
@@ -95,11 +95,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.44,
+        "probe_seconds": 2.4,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.73,
+        "seconds": 3.79,
         "resolution_verified": true
       }
     },
@@ -115,11 +115,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 3.26,
+        "probe_seconds": 2.67,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 4.57,
+        "seconds": 4.07,
         "resolution_verified": true
       }
     },
@@ -135,11 +135,11 @@
         "audio_codecs": [
           "mp2"
         ],
-        "probe_seconds": 6.27,
+        "probe_seconds": 6.6,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 9.0,
+        "seconds": 9.82,
         "resolution_verified": true
       }
     },
@@ -155,11 +155,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.21,
+        "probe_seconds": 2.37,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.49,
+        "seconds": 3.75,
         "resolution_verified": true
       }
     },
@@ -175,11 +175,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.21,
+        "probe_seconds": 2.35,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.5,
+        "seconds": 3.73,
         "resolution_verified": true
       }
     },
@@ -195,11 +195,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 3.44,
+        "probe_seconds": 2.57,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 4.72,
+        "seconds": 3.95,
         "resolution_verified": true
       }
     },
@@ -210,7 +210,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.31,
+        "seconds": 0.43,
         "resolution_verified": false
       }
     },
@@ -226,11 +226,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.22,
+        "probe_seconds": 2.36,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 4.96,
+        "seconds": 3.76,
         "resolution_verified": true
       }
     },
@@ -246,11 +246,11 @@
         "audio_codecs": [
           "mp2"
         ],
-        "probe_seconds": 6.78,
+        "probe_seconds": 5.92,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 10.13,
+        "seconds": 8.55,
         "resolution_verified": true
       }
     },
@@ -266,11 +266,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 11.87,
+        "probe_seconds": 8.85,
         "ok": true,
         "ad_markers": false,
         "custom_headers": true,
-        "seconds": 14.87,
+        "seconds": 11.04,
         "resolution_verified": true
       }
     },
@@ -283,24 +283,6 @@
         "resolution_verified": false
       }
     },
-    "russkiybestseller.ru": {
-      "name": "russkiybestseller.ru",
-      "group": null,
-      "check": {
-        "ok": false,
-        "height": 0,
-        "error": "No working cinema source"
-      }
-    },
-    "russkiydetektiv.ru": {
-      "name": "russkiydetektiv.ru",
-      "group": null,
-      "check": {
-        "ok": false,
-        "height": 0,
-        "error": "No working cinema source"
-      }
-    },
     "russkiyroman.ru": {
       "name": "Russkiy roman (1080p)",
       "group": "Rusiya",
@@ -308,7 +290,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.32,
+        "seconds": 0.42,
         "resolution_verified": false
       }
     },
@@ -319,7 +301,7 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.51,
+        "seconds": 0.48,
         "resolution_verified": false
       }
     },
@@ -330,7 +312,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.67,
+        "seconds": 0.74,
         "resolution_verified": false
       }
     },
@@ -346,11 +328,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 6.97,
+        "probe_seconds": 5.33,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 11.29,
+        "seconds": 8.28,
         "resolution_verified": true
       }
     },
@@ -375,11 +357,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 5.23,
+        "probe_seconds": 4.44,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 6.54,
+        "seconds": 5.82,
         "resolution_verified": true
       }
     }
