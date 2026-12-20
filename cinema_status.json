@@ -13,11 +13,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 4.23,
+        "probe_seconds": 5.43,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 6.17,
+        "seconds": 6.59,
         "resolution_verified": true
       }
     },
@@ -33,11 +33,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.31,
+        "probe_seconds": 4.06,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.61,
+        "seconds": 5.49,
         "resolution_verified": true
       }
     },
@@ -48,7 +48,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.32,
+        "seconds": 0.29,
         "resolution_verified": false
       }
     },
@@ -59,7 +59,7 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.48,
+        "seconds": 0.33,
         "resolution_verified": false
       }
     },
@@ -75,11 +75,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 4.61,
+        "probe_seconds": 3.8,
         "ok": true,
         "ad_markers": false,
         "custom_headers": true,
-        "seconds": 5.69,
+        "seconds": 4.3,
         "resolution_verified": true
       }
     },
@@ -95,11 +95,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.27,
+        "probe_seconds": 3.01,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.46,
+        "seconds": 4.32,
         "resolution_verified": true
       }
     },
@@ -115,11 +115,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.2,
+        "probe_seconds": 7.65,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.44,
+        "seconds": 8.72,
         "resolution_verified": true
       }
     },
@@ -135,11 +135,11 @@
         "audio_codecs": [
           "mp2"
         ],
-        "probe_seconds": 7.01,
+        "probe_seconds": 4.67,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 11.0,
+        "seconds": 6.67,
         "resolution_verified": true
       }
     },
@@ -155,11 +155,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.16,
+        "probe_seconds": 8.77,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.41,
+        "seconds": 9.84,
         "resolution_verified": true
       }
     },
@@ -175,11 +175,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.36,
+        "probe_seconds": 5.79,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.57,
+        "seconds": 6.87,
         "resolution_verified": true
       }
     },
@@ -195,11 +195,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.15,
+        "probe_seconds": 3.6,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.44,
+        "seconds": 4.68,
         "resolution_verified": true
       }
     },
@@ -226,11 +226,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 2.13,
+        "probe_seconds": 4.4,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 3.36,
+        "seconds": 6.43,
         "resolution_verified": true
       }
     },
@@ -246,11 +246,11 @@
         "audio_codecs": [
           "mp2"
         ],
-        "probe_seconds": 5.51,
+        "probe_seconds": 4.98,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 9.08,
+        "seconds": 7.28,
         "resolution_verified": true
       }
     },
@@ -266,11 +266,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 11.89,
+        "probe_seconds": 14.16,
         "ok": true,
         "ad_markers": false,
         "custom_headers": true,
-        "seconds": 14.42,
+        "seconds": 16.81,
         "resolution_verified": true
       }
     },
@@ -290,7 +290,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.32,
+        "seconds": 0.29,
         "resolution_verified": false
       }
     },
@@ -301,7 +301,7 @@
         "ok": false,
         "error": "HTTP Error 404: Not Found",
         "height": 0,
-        "seconds": 0.49,
+        "seconds": 0.34,
         "resolution_verified": false
       }
     },
@@ -312,7 +312,7 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "height": 0,
-        "seconds": 0.62,
+        "seconds": 0.56,
         "resolution_verified": false
       }
     },
@@ -328,11 +328,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 6.49,
+        "probe_seconds": 3.67,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 9.39,
+        "seconds": 5.64,
         "resolution_verified": true
       }
     },
@@ -357,11 +357,11 @@
         "audio_codecs": [
           "aac"
         ],
-        "probe_seconds": 4.22,
+        "probe_seconds": 4.49,
         "ok": true,
         "ad_markers": false,
         "custom_headers": false,
-        "seconds": 5.49,
+        "seconds": 5.56,
         "resolution_verified": true
       }
     }
