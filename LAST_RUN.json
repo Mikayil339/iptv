@@ -1,22 +1,22 @@
 {
-  "channels": 507,
-  "healthy": 507,
-  "replaced": 5,
+  "channels": 502,
+  "healthy": 502,
+  "replaced": 2,
   "groups": {
-    "Azərbaycan": 27,
-    "Türkiyə": 190,
+    "Azərbaycan": 26,
+    "Türkiyə": 185,
     "Türk Filmləri və Dublyaj": 3,
-    "Rusiya": 178,
+    "Rusiya": 179,
     "Futbol və idman": 106,
     "Horror": 2,
     "1080p Russian Movies": 1
   },
-  "checked_at_utc": "2026-12-27T13:41:51+00:00",
+  "checked_at_utc": "2026-12-27T22:29:52+00:00",
   "required_channels": {
     "trtbelgesel.tr": false,
     "pobeda.ru": true,
     "mosfilmgoldcollection.ru": true
   },
   "tracked_channels": 725,
-  "hidden_channels": 218
+  "hidden_channels": 223
 }

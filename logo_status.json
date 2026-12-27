@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T13:48:02+00:00",
+  "checked_at": "2026-12-27T22:35:56+00:00",
   "metadata_error": null,
   "supplemental_error": null,
   "channels": {
@@ -207,12 +207,6 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "ertv.tr": {
-      "path": "logos/ertv.tr-fe96d832dfbe.png",
-      "source": "https://i.imgur.com/VDGEPrD.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "estv.tr": {
       "path": "logos/estv.tr-2987e94d210a.png",
       "source": "https://i.imgur.com/epAEBrp.png",
@@ -241,7 +235,7 @@
       "path": "logos/film.screen.tr-eaae00b6e3a8.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "fortunatv.tr": {
       "path": "logos/fortunatv.tr-99c39b722e91.png",
@@ -439,7 +433,7 @@
       "path": "logos/persianaturkiye.fr-eb3d6cfd34b3.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "powerdance.tr": {
       "path": "logos/powerdance.tr-a8105622554d.png",
@@ -1249,7 +1243,7 @@
       "path": "logos/samaragis.ru-a071462c7631.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "theexplorers.ru": {
       "path": "logos/theexplorers.ru-7ca13973311c.png",
@@ -1297,7 +1291,7 @@
       "path": "logos/name-anewztv-a8c8d4159d18.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "bikanal.tr": {
       "path": "logos/bikanal.tr-ca60c49341c6.png",
@@ -1345,7 +1339,7 @@
       "path": "logos/shirvantv.az-bb8497434248.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "showplustv.az": {
       "path": "logos/showplustv.az-c48dc6f3786a.png",
@@ -1603,7 +1597,7 @@
       "path": "logos/tvssportsbureau.us-7caa6a50a76d.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "tvsturbo.us": {
       "path": "logos/tvsturbo.us-17d84cecba59.png",
@@ -1705,13 +1699,13 @@
       "path": "logos/name-musicazerbaijan-67d618f46278.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "name:sonumidtv": {
-      "path": "logos/name-sonumidtv-40451ea9c5ae.png",
+      "path": "logos/name-sonumidtv-77e6fd99a215.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "surgut24.ru": {
       "path": "logos/surgut24.ru-c6a4b484c7ad.png",
@@ -1911,12 +1905,6 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "cbssportsgolazonetwork.us": {
-      "path": "logos/cbssportsgolazonetwork.us-56f7d7b2d196.png",
-      "source": "https://i.imgur.com/eMjutHS.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "now.tr": {
       "path": "logos/now.tr-0bd43a569f27.png",
       "source": "https://i.imgur.com/5EYjWK7.png",
@@ -1971,12 +1959,6 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "willowsports.us": {
-      "path": "logos/willowsports.us-c955f4bd46a9.png",
-      "source": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "sever.ru": {
       "path": "logos/sever.ru-751ea2fc345a.png",
       "source": "https://i.imgur.com/sTOQLYl.png",
@@ -2017,7 +1999,7 @@
       "path": "logos/kanal32.tr-90fa33b0b138.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "linetv.tr": {
       "path": "logos/linetv.tr-d5bb7af1a551.png",
@@ -2235,12 +2217,6 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "eurasia.ru": {
-      "path": "logos/eurasia.ru-8a36840b0e42.png",
-      "source": "https://i.imgur.com/4JUHIVS.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "rtbalkan.ru": {
       "path": "logos/rtbalkan.ru-e8644fef9c71.png",
       "source": "https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg",
@@ -2299,7 +2275,7 @@
       "path": "logos/name-trsozcutv-d9f3d517cda5.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "kayitv.tr": {
       "path": "logos/kayitv.tr-4b9a1f521562.png",
@@ -2341,7 +2317,7 @@
       "path": "logos/yesnetwork.us-31defa0d4ee3.png",
       "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/YES_Network_logo.svg/960px-YES_Network_logo.svg.png",
       "fallback": false,
-      "checked_at": "2026-12-20T21:55:21+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "firstmusicchannel.by": {
       "path": "logos/firstmusicchannel.by-e578c71334b6.png",
@@ -2401,7 +2377,7 @@
       "path": "logos/name-zahratv-d6eb5beb1258.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "number1tv.tr": {
       "path": "logos/number1tv.tr-03caa167799a.png",
@@ -2448,12 +2424,6 @@
     "plutotvhandbolllive.se": {
       "path": "logos/plutotvhandbolllive.se-47eea4a749f4.png",
       "source": "https://images.pluto.tv/channels/686faf533ffa5e0c912688e7/colorLogoPNG_1762169254016.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
-    "f1channel.ie": {
-      "path": "logos/f1channel.ie-00766656b8b3.png",
-      "source": "https://i.imgur.com/cjXzWsI.png",
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
@@ -2553,12 +2523,6 @@
       "fallback": false,
       "checked_at": "2026-12-22T14:33:13+00:00"
     },
-    "billiardtv.us": {
-      "path": "logos/billiardtv.us-a958badfba11.png",
-      "source": "https://i.imgur.com/BZijfKh.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "mlb.us": {
       "path": "logos/mlb.us-50c273f6126f.png",
       "source": "https://i.imgur.com/ym3su2J.png",
@@ -2600,12 +2564,6 @@
       "source": "https://i.imgur.com/tudXdOZ.png",
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
-    },
-    "kanal65music.az": {
-      "path": "logos/kanal65music.az-660862f76ae4.png",
-      "source": null,
-      "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
     },
     "nflnetwork.us": {
       "path": "logos/nflnetwork.us-f1c60d5393f1.png",
@@ -2653,7 +2611,7 @@
       "path": "logos/ftv.az-2c0806c6104a.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "plutotvcompetition.us": {
       "path": "logos/plutotvcompetition.us-cbb1e08a9ab7.png",
@@ -2757,29 +2715,11 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "monsterjam.us": {
-      "path": "logos/monsterjam.us-930444758b28.png",
-      "source": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
-    "flashhabertv.tr": {
-      "path": "logos/flashhabertv.tr-5b624b4a0490.png",
-      "source": null,
-      "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
-    },
-    "cityedenkinomistika.ru": {
-      "path": "logos/cityedenkinomistika.ru-3cdb31f46d94.png",
-      "source": "https://i.imgur.com/s1Pid0K.png",
-      "fallback": false,
-      "checked_at": "2026-12-23T14:18:13+00:00"
-    },
     "brfernsehennord.de": {
       "path": "logos/brfernsehennord.de-ece4ebdfbe6f.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "name:terramaterwild": {
       "path": "logos/name-terramaterwild-7b83965785ae.png",
@@ -2790,12 +2730,6 @@
     "cbssportshq.us": {
       "path": "logos/cbssportshq.us-0e1ec8daa772.png",
       "source": "https://i.imgur.com/q8BENJg.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
-    "tennischannel.us": {
-      "path": "logos/tennischannel.us-716a79a4ebe2.png",
-      "source": "https://i.imgur.com/tsljAnY.png",
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
@@ -2895,18 +2829,6 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "docubox.nl": {
-      "path": "logos/docubox.nl-e6ad5119fbf5.png",
-      "source": "https://i.imgur.com/pX4U9OG.png",
-      "fallback": false,
-      "checked_at": "2026-12-26T06:24:12+00:00"
-    },
-    "cityedenkinoklassika.ru": {
-      "path": "logos/cityedenkinoklassika.ru-4343c80abb75.png",
-      "source": "https://i.imgur.com/0qGCS1S.png",
-      "fallback": false,
-      "checked_at": "2026-12-23T14:18:13+00:00"
-    },
     "redbulltv.at": {
       "path": "logos/redbulltv.at-281b4ef14b20.png",
       "source": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
@@ -2919,12 +2841,6 @@
       "fallback": false,
       "checked_at": "2026-12-26T06:24:12+00:00"
     },
-    "nhratv.us": {
-      "path": "logos/nhratv.us-01d48d3302ba.png",
-      "source": "https://i.imgur.com/jZgcm4k.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "teledom.ru": {
       "path": "logos/teledom.ru-be3135e3278d.png",
       "source": "https://i.imgur.com/071JRrb.png",
@@ -2936,12 +2852,6 @@
       "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/aljazeera-uk.png",
       "fallback": false,
       "checked_at": "2026-12-26T06:24:12+00:00"
-    },
-    "dha.tr": {
-      "path": "logos/dha.tr-fa8dd6556be3.png",
-      "source": "https://i.imgur.com/VZhag2x.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
     },
     "kozatv.tr": {
       "path": "logos/kozatv.tr-d0700b669046.png",
@@ -2985,12 +2895,6 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "probusiness.ru": {
-      "path": "logos/probusiness.ru-0958ed81d7cd.png",
-      "source": "https://i.imgur.com/1u8KvTD.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "nowtv.tr": {
       "path": "logos/nowtv.tr-9370aa57ccc5.png",
       "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/now-tr.png",
@@ -3013,7 +2917,7 @@
       "path": "logos/cgtndocumentary-5aeb0ea7472d.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "360.ru": {
       "path": "logos/360.ru-fb5b08c7de31.png",
@@ -3038,12 +2942,6 @@
       "source": "https://i.imgur.com/r3u0mxr.png",
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
-    },
-    "cityedenkinoaction.ru": {
-      "path": "logos/cityedenkinoaction.ru-7561bc3e1692.png",
-      "source": "https://i.imgur.com/uuzuvD0.png",
-      "fallback": false,
-      "checked_at": "2026-12-23T14:18:13+00:00"
     },
     "draftkingsnetwork.us": {
       "path": "logos/draftkingsnetwork.us-fb3fbe51b7ac.png",
@@ -3081,17 +2979,11 @@
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
     },
-    "plutotvsnooker900.us": {
-      "path": "logos/plutotvsnooker900.us-d502feb74699.png",
-      "source": "https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
-    },
     "nowmusicaz.az": {
       "path": "logos/nowmusicaz.az-aa7f3ecf5a11.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "trtgenc.tr": {
       "path": "logos/trtgenc.tr-ae9d4798d4c3.png",
@@ -3109,7 +3001,7 @@
       "path": "logos/ulduzmusicaz.az-7471744a81f3.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "aclcornholetv.us": {
       "path": "logos/aclcornholetv.us-acabe0107dbe.png",
@@ -3117,11 +3009,137 @@
       "fallback": false,
       "checked_at": "2026-12-21T06:04:51+00:00"
     },
+    "channel10.ru": {
+      "path": "logos/channel10.ru-4b2820277f1b.png",
+      "source": "https://i.imgur.com/k8JjFDw.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "cine5tv.tr": {
+      "path": "logos/cine5tv.tr-2d85006e74f5.png",
+      "source": "https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png",
+      "fallback": false,
+      "checked_at": "2026-12-27T13:48:02+00:00"
+    },
+    "kanal7.tr": {
+      "path": "logos/kanal7.tr-224c32960357.png",
+      "source": "https://i.imgur.com/0gq9xOm.png",
+      "fallback": false,
+      "checked_at": "2026-12-27T13:48:02+00:00"
+    },
+    "ertv.tr": {
+      "path": "logos/ertv.tr-fe96d832dfbe.png",
+      "source": "https://i.imgur.com/VDGEPrD.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "cbssportsgolazonetwork.us": {
+      "path": "logos/cbssportsgolazonetwork.us-56f7d7b2d196.png",
+      "source": "https://i.imgur.com/eMjutHS.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "willowsports.us": {
+      "path": "logos/willowsports.us-c955f4bd46a9.png",
+      "source": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "eurasia.ru": {
+      "path": "logos/eurasia.ru-8a36840b0e42.png",
+      "source": "https://i.imgur.com/4JUHIVS.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "f1channel.ie": {
+      "path": "logos/f1channel.ie-00766656b8b3.png",
+      "source": "https://i.imgur.com/cjXzWsI.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "billiardtv.us": {
+      "path": "logos/billiardtv.us-a958badfba11.png",
+      "source": "https://i.imgur.com/BZijfKh.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "kanal65music.az": {
+      "path": "logos/kanal65music.az-660862f76ae4.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-27T22:35:56+00:00"
+    },
+    "monsterjam.us": {
+      "path": "logos/monsterjam.us-930444758b28.png",
+      "source": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "flashhabertv.tr": {
+      "path": "logos/flashhabertv.tr-5b624b4a0490.png",
+      "source": null,
+      "fallback": true,
+      "checked_at": "2026-12-27T22:35:56+00:00"
+    },
+    "cityedenkinomistika.ru": {
+      "path": "logos/cityedenkinomistika.ru-3cdb31f46d94.png",
+      "source": "https://i.imgur.com/s1Pid0K.png",
+      "fallback": false,
+      "checked_at": "2026-12-23T14:18:13+00:00"
+    },
+    "tennischannel.us": {
+      "path": "logos/tennischannel.us-716a79a4ebe2.png",
+      "source": "https://i.imgur.com/tsljAnY.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "docubox.nl": {
+      "path": "logos/docubox.nl-e6ad5119fbf5.png",
+      "source": "https://i.imgur.com/pX4U9OG.png",
+      "fallback": false,
+      "checked_at": "2026-12-26T06:24:12+00:00"
+    },
+    "cityedenkinoklassika.ru": {
+      "path": "logos/cityedenkinoklassika.ru-4343c80abb75.png",
+      "source": "https://i.imgur.com/0qGCS1S.png",
+      "fallback": false,
+      "checked_at": "2026-12-23T14:18:13+00:00"
+    },
+    "nhratv.us": {
+      "path": "logos/nhratv.us-01d48d3302ba.png",
+      "source": "https://i.imgur.com/jZgcm4k.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "dha.tr": {
+      "path": "logos/dha.tr-fa8dd6556be3.png",
+      "source": "https://i.imgur.com/VZhag2x.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "probusiness.ru": {
+      "path": "logos/probusiness.ru-0958ed81d7cd.png",
+      "source": "https://i.imgur.com/1u8KvTD.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
+    "cityedenkinoaction.ru": {
+      "path": "logos/cityedenkinoaction.ru-7561bc3e1692.png",
+      "source": "https://i.imgur.com/uuzuvD0.png",
+      "fallback": false,
+      "checked_at": "2026-12-23T14:18:13+00:00"
+    },
+    "plutotvsnooker900.us": {
+      "path": "logos/plutotvsnooker900.us-d502feb74699.png",
+      "source": "https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png",
+      "fallback": false,
+      "checked_at": "2026-12-25T06:40:55+00:00"
+    },
     "pickleballtv.us": {
       "path": "logos/pickleballtv.us-471c347798d6.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "sonysportsten2.in": {
       "path": "logos/sonysportsten2.in-4a65f8fa8eac.png",
@@ -3151,7 +3169,7 @@
       "path": "logos/balacantv.az-32a4e670b1bf.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "kongresstv.ru": {
       "path": "logos/kongresstv.ru-b755fe733cf7.png",
@@ -3181,7 +3199,7 @@
       "path": "logos/tabii.tv.tr-ebc8bd934351.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "name:tabiitv": {
       "path": "logos/name-tabiitv-2f96ce387a11.png",
@@ -3230,12 +3248,6 @@
       "source": "https://i.imgur.com/JT5pp3Y.png",
       "fallback": false,
       "checked_at": "2026-12-23T23:24:26+00:00"
-    },
-    "channel10.ru": {
-      "path": "logos/channel10.ru-4b2820277f1b.png",
-      "source": "https://i.imgur.com/k8JjFDw.png",
-      "fallback": false,
-      "checked_at": "2026-12-25T06:40:55+00:00"
     },
     "cityedenkinodok.ru": {
       "path": "logos/cityedenkinodok.ru-5ffdf701b8ca.png",
@@ -3493,7 +3505,7 @@
       "path": "logos/name-knmusictv-bfc252744f92.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "golfchannel.us": {
       "path": "logos/golfchannel.us-1e25f4d91784.png",
@@ -3685,7 +3697,7 @@
       "path": "logos/abcnews-f9f8e5452f2c.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "abc news australia": {
       "path": "logos/abc-news-australia-39ed3da7a897.png",
@@ -3757,7 +3769,7 @@
       "path": "logos/name-vevopopfast-bd2e6640e20f.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "vremya.ru": {
       "path": "logos/vremya.ru-9680a5422f55.png",
@@ -4213,7 +4225,7 @@
       "path": "logos/name-anewz-5ac971d89b20.png",
       "source": null,
       "fallback": true,
-      "checked_at": "2026-12-27T13:48:02+00:00"
+      "checked_at": "2026-12-27T22:35:56+00:00"
     },
     "bridgedance.ru": {
       "path": "logos/bridgedance.ru-b610b88fe271.png",
@@ -4310,18 +4322,6 @@
       "source": "https://i.imgur.com/gBokU5i.png",
       "fallback": false,
       "checked_at": "2026-12-25T06:40:55+00:00"
-    },
-    "cine5tv.tr": {
-      "path": "logos/cine5tv.tr-2d85006e74f5.png",
-      "source": "https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png",
-      "fallback": false,
-      "checked_at": "2026-12-27T13:48:02+00:00"
-    },
-    "kanal7.tr": {
-      "path": "logos/kanal7.tr-224c32960357.png",
-      "source": "https://i.imgur.com/0gq9xOm.png",
-      "fallback": false,
-      "checked_at": "2026-12-27T13:48:02+00:00"
     }
   }
 }
