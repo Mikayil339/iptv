@@ -1,6 +1,6 @@
 # Yayım vəziyyəti
 
-Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
+Son yoxlama (UTC): 2026-12-29T20:12:42+00:00
 
 | Ölkə | Kanal | Vəziyyət | Ardıcıl uğursuz yoxlama |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Azərbaycan | Kanal S | ok | 0 |
 | Azərbaycan | Azad TV (1080p) | ok | 0 |
 | Türkiyə | SHOW TV | ok | 0 |
-| Türkiyə | KANAL D | ok | 0 |
+| Türkiyə | KANAL D | ok_after_retry | 0 |
 | Türkiyə | Star TV (720p) | ok | 0 |
 | Türkiyə | HABERTURK | ok | 0 |
 | Türkiyə | NTV | ok | 0 |
@@ -98,7 +98,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Türkiyə | TRT COCUK DIYANET | ok | 0 |
 | Türkiyə | TRT EBA Ortaokul (720p) | ok | 0 |
 | Türkiyə | TRT Kurdî (1440p) | ok | 0 |
-| Türkiyə | TRT Müzik (1440p) | ok_after_retry | 0 |
+| Türkiyə | TRT Müzik (720p) | replaced | 0 |
 | Türkiyə | TRT NOSTALJI | ok | 0 |
 | Türkiyə | TRT Türk (1440p) | replaced | 0 |
 | Türkiyə | TRT World (1440p) [Not 24/7] | replaced | 0 |
@@ -117,7 +117,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Rusiya | 5 minut tishiny (720p) | ok | 0 |
 | Rusiya | AIST TV (1080p) | ok | 0 |
 | Rusiya | Arkhyz 24 (1080p) | ok | 0 |
-| Rusiya | Big Asia (720p) | ok_after_retry | 0 |
+| Rusiya | Big Asia (720p) | ok | 0 |
 | Rusiya | Carousel +4 (576p) | ok | 0 |
 | Rusiya | Euronews Russian (720p) | ok | 0 |
 | Rusiya | Eurosport 1 Russia (1080p) | ok | 0 |
@@ -135,7 +135,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Rusiya | NTV (Russia) HD (576p) | ok | 0 |
 | Rusiya | NTV Vitrina (808p) | ok | 0 |
 | Rusiya | Radio Rossii (720p) | ok | 0 |
-| Rusiya | RT Documentary Russian (1080p) | ok | 0 |
+| Rusiya | RT Documentary Russian (720p) | ok | 0 |
 | Rusiya | Russia-1 HD (1080p) | ok | 0 |
 | Rusiya | Russia-K HD (1080p) | ok | 0 |
 | Rusiya | Sankt-Peterburg HD (1080p) | ok | 0 |
@@ -163,7 +163,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Rusiya | NTM (720p) [Not 24/7] | ok | 0 |
 | Rusiya | NTS (1080p) [Not 24/7] | ok | 0 |
 | Rusiya | NVK Sakha (1080p) [Not 24/7] | ok | 0 |
-| Rusiya | Prima (Russia) (1080p) | ok_after_retry | 0 |
+| Rusiya | Prima (Russia) (1080p) | ok | 0 |
 | Rusiya | Skoraya pomoshch (720p) | ok | 0 |
 | Rusiya | Strana FM | ok | 0 |
 | Rusiya | TKR (720p) [Not 24/7] | ok | 0 |
@@ -173,10 +173,10 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Rusiya | Balabol (720p) | ok | 0 |
 | Beynəlxalq | 30A Golf Kingdom (720p) | ok | 0 |
 | Beynəlxalq | ACC Digital Network (1080p) | ok | 0 |
-| Beynəlxalq | Bellator MMA | ok_after_retry | 0 |
+| Beynəlxalq | Bellator MMA | ok | 0 |
 | Beynəlxalq | Cricket Gold (1080p) | ok | 0 |
-| Beynəlxalq | DAZN Combat (684p) | ok_after_retry | 0 |
-| Beynəlxalq | ESPN 2 (United States) HD (1080p) | ok | 0 |
+| Beynəlxalq | DAZN Combat (684p) | ok | 0 |
+| Beynəlxalq | ESPN 2 (United States) HD (720p) | ok | 0 |
 | Beynəlxalq | ESPNU HD (720p) | ok | 0 |
 | Beynəlxalq | Fast&FunBox | ok | 0 |
 | Beynəlxalq | FCK Lovinderne | ok | 0 |
@@ -192,8 +192,8 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Beynəlxalq | MUTV (720p) | ok | 0 |
 | Beynəlxalq | Nautical Channel (720p) | ok | 0 |
 | Beynəlxalq | Oman Sports TV (1080p) [Not 24/7] | ok | 0 |
-| Beynəlxalq | Pluto TV Snooker 900 (Sweden) DK (684p) | replaced | 0 |
-| Beynəlxalq | Pluto TV Sport (Sweden) | replaced | 0 |
+| Beynəlxalq | Pluto TV Snooker 900 (Sweden) DK (684p) | unavailable_kept | 1 |
+| Beynəlxalq | Pluto TV Sport (Sweden) | unavailable_kept | 1 |
 | Beynəlxalq | Racer Select (1080p) | ok | 0 |
 | Beynəlxalq | Real Madrid TV English | ok | 0 |
 | Beynəlxalq | Right Now TV (720p) | ok | 0 |
@@ -206,7 +206,6 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Beynəlxalq | Trace Sport Stars (1080p) | ok | 0 |
 | Beynəlxalq | Unbeaten (1080p) | ok | 0 |
 | Beynəlxalq | World Poker Tour (1080p) | ok | 0 |
-| Rusiya | Pobeda / Победа (576p) | unavailable_kept | 1 |
 | Rusiya | Samara-GIS (1080p) [Not 24/7] | ok | 0 |
 | Rusiya | The Explorers (1080p) | ok | 0 |
 | Rusiya | Volleyball (576p) | ok | 0 |
@@ -229,22 +228,21 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Azərbaycan | Show Plus TV | ok | 0 |
 | Türkiyə | TRT MUZIK | ok | 0 |
 | Rusiya | TV PRO | ok | 0 |
-| Türkiyə | CGTN | ok | 0 |
+| Türkiyə | CGTN | ok_after_retry | 0 |
 | Türkiyə | Kanal V (720p) [Not 24/7] | ok | 0 |
 | Rusiya | Kinomix (576p) | ok | 0 |
 | Rusiya | NST (576p) | ok | 0 |
-| Rusiya | Russia-24 (720p) | replaced | 0 |
+| Rusiya | Russia-24 (720p) | ok | 0 |
 | Rusiya | Muz-TV (576p) | ok | 0 |
 | Rusiya | Indiyskoye Kino (576p) | ok | 0 |
 | Rusiya | Kino TV HD (576p) | ok | 0 |
 | Rusiya | Channel One HD (576p) [Geo-blocked] | ok | 0 |
 | Rusiya | Friday! (576p) | ok | 0 |
 | Rusiya | Solnce (576p) | ok | 0 |
-| Rusiya | TNT (Russia) (576p) | unavailable_kept | 1 |
 | Rusiya | TV Centr (1080p) | ok | 0 |
 | Türkiyə | TV 42 (480p) | ok | 0 |
 | Rusiya | Channel 8 Novosibirsk (480i) | ok | 0 |
-| Rusiya | Енисей (1080p) [Not 24/7] | ok | 0 |
+| Rusiya | Енисей (576p) [Not 24/7] | replaced | 0 |
 | Rusiya | Gubernia Samara (576p) | ok | 0 |
 | Rusiya | Moskva. Doveriye (576p) | ok | 0 |
 | Rusiya | Shchyolkovskoe TV (1080p) [Not 24/7] | ok | 0 |
@@ -252,7 +250,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Rusiya | Spas (576p) | ok | 0 |
 | Rusiya | Tamyr (576p) | ok | 0 |
 | Türkiyə | Cine 1 (1080p) | ok | 0 |
-| Rusiya | Vostok 24 [Geo-blocked] | ok_after_retry | 0 |
+| Rusiya | Vostok 24 [Geo-blocked] | ok | 0 |
 | Rusiya | RU.TV (1080p) | ok | 0 |
 | Rusiya | Radio Mir (720p) | ok | 0 |
 | Rusiya | Kinopremyera (1080p) | ok | 0 |
@@ -267,11 +265,11 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Rusiya | viju TV1000 russkoe (576p) | ok | 0 |
 | Rusiya | viju TV1000 (576p) | ok | 0 |
 | Beynəlxalq | TVS Bowling Network (720p) | ok | 0 |
-| Beynəlxalq | TVS Boxing (720p) | ok | 0 |
-| Beynəlxalq | TVS Sports Bureau (480p) | ok | 0 |
+| Beynəlxalq | TVS Boxing (720p) | unavailable_kept | 1 |
+| Beynəlxalq | TVS Sports Bureau (720p) | ok | 0 |
 | Beynəlxalq | TVS Turbo (360p) | ok | 0 |
-| Beynəlxalq | TVS Women Sports (720p) | ok | 0 |
-| Beynəlxalq | TVS Sports (720p) [Not 24/7] | ok | 0 |
+| Beynəlxalq | TVS Women Sports (360p) | ok | 0 |
+| Beynəlxalq | TVS Sports (360p) [Not 24/7] | ok | 0 |
 | Türkiyə | TV Den (468p) [Not 24/7] | ok | 0 |
 | Rusiya | Belgorod 24 (720p) | ok | 0 |
 | Rusiya | Duma TV (720p) | ok | 0 |
@@ -317,7 +315,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Rusiya | TV 21 (576p) | ok | 0 |
 | Rusiya | T24 (576p) | ok | 0 |
 | Türkiyə | On4 TV (720p) | ok | 0 |
-| Rusiya | Timeless Dizi Channel (Russia) | ok_after_retry | 0 |
+| Rusiya | Timeless Dizi Channel (Russia) | ok | 0 |
 | Türkiyə | Med Muzik (1080p) | ok | 0 |
 | Türkiyə | Satranç TV (480p) [Not 24/7] | ok | 0 |
 | Türkiyə | NOW (720p) | ok | 0 |
@@ -328,7 +326,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Türkiyə | Ton TV (1080p) [Not 24/7] | ok | 0 |
 | Beynəlxalq | NHL AntenaPlay (576i) [Not 24/7] | ok | 0 |
 | Rusiya | Sever | ok | 0 |
-| Beynəlxalq | NBA TV (1080p) | ok | 0 |
+| Beynəlxalq | NBA TV (720p) | ok | 0 |
 | Türkiyə | KRAL Pop TV (720p) | ok | 0 |
 | Türkiyə | Altas TV (720p) | ok | 0 |
 | Türkiyə | Cay TV (720p) [Geo-blocked] | ok | 0 |
@@ -341,7 +339,7 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Türkiyə | TV 52 (720p) [Not 24/7] | ok | 0 |
 | Türkiyə | Afroturk TV (1080p) | ok | 0 |
 | Rusiya | Nika TV (720p) [Not 24/7] | ok | 0 |
-| Beynəlxalq | TVS Classic Sports (720p) | ok | 0 |
+| Beynəlxalq | TVS Classic Sports (480p) | ok | 0 |
 | Türkiyə | A Spor (1080p) | ok | 0 |
 | Türkiyə | A2TV (1080p) | ok | 0 |
 | Türkiyə | Minika Cocuk (720p) | ok | 0 |
@@ -358,7 +356,6 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Türkiyə | A2 | ok | 0 |
 | Türkiyə | HTSpor TV (1080p) | ok | 0 |
 | Rusiya | Ministerstvo idey (576p) | ok | 0 |
-| Beynəlxalq | Brondby TV | unavailable_kept | 1 |
 | Rusiya | Nevskiy (720p) | ok | 0 |
 | Rusiya | Perviy otdel (720p) | ok | 0 |
 | Rusiya | Pes (720p) | ok | 0 |
@@ -369,14 +366,12 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Türkiyə | Ilke TV (1080p) | ok | 0 |
 | Türkiyə | Haber61 TV (720p) [Not 24/7] | ok | 0 |
 | Rusiya | OTV-Prim | ok | 0 |
-| Beynəlxalq | Pluto TV Handboll Highlights | unavailable_kept | 1 |
-| Rusiya | RT Balkan (1080p) | unavailable_kept | 1 |
 | Azərbaycan | Space TV (1080p) | ok | 0 |
 | Türkiyə | Spacetoon Turkey (720p) [Not 24/7] | ok | 0 |
-| Rusiya | Prodvizhenie (480p) | ok_after_retry | 0 |
+| Rusiya | Prodvizhenie (1080p) | ok | 0 |
 | Rusiya | Astrahan 24 (720p) | ok | 0 |
 | Beynəlxalq | ESPN (United States) HD (720p) | ok | 0 |
-| Rusiya | First Music Channel Russia (1080p) | ok_after_retry | 0 |
+| Rusiya | First Music Channel Russia (1080p) | ok | 0 |
 | Türkiyə | TR:SOZCU TV | ok | 0 |
 | Türkiyə | Kayi TV (1080p) | ok | 0 |
 | Rusiya | Svoyo TV (1080p) | ok | 0 |
@@ -395,11 +390,11 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Türkiyə | Number 1 TV (720p) | ok | 0 |
 | Türkiyə | TGRT HABER | ok | 0 |
 | Rusiya | TNV-Planet (576p) | ok | 0 |
-| Türkiyə | Das Erste | ok | 0 |
+| Türkiyə | Das Erste | ok_after_retry | 0 |
 | Beynəlxalq | Pluto TV Handboll Live | ok | 0 |
-| Türkiyə | ATV (360p) | replaced | 0 |
+| Türkiyə | ATV (360p) | ok | 0 |
 | Türkiyə | Number 1 Ask (720p) | ok | 0 |
-| Rusiya | Smile TV (720p) | ok | 0 |
+| Rusiya | Smile TV (360p) | ok | 0 |
 | Beynəlxalq | FUEL TV (1080p) | ok | 0 |
 | Beynəlxalq | ACC Network (720p) | ok | 0 |
 | Beynəlxalq | Big Ten Network (1080p) | ok | 0 |
@@ -407,64 +402,54 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Türkiyə | BRT 1 | ok | 0 |
 | Rusiya | Match! Ultra (576p) | ok | 0 |
 | Rusiya | Channel 5 (Russia) (240p) | ok | 0 |
-| Rusiya | Domashniy (240p) | ok | 0 |
+| Rusiya | Domashniy (360p) | ok | 0 |
 | Türkiyə | A Haber (1080p) | ok | 0 |
 | Beynəlxalq | FloRacing (1080p) | ok | 0 |
-| Rusiya | RBK-TV (720p) | ok_after_retry | 0 |
+| Rusiya | RBK-TV (1080p) | ok | 0 |
 | Beynəlxalq | FloHockey (1080p) | ok | 0 |
 | Rusiya | Radio 1 (Russia) (720p) [Geo-blocked] | ok | 0 |
 | Beynəlxalq | NHL Network (1080p) | ok | 0 |
-| Türkiyə | Diyanet TV (1080p) | ok_after_retry | 0 |
-| Türkiyə | TV 264 (1080p) | ok | 0 |
+| Türkiyə | Diyanet TV (1080p) | ok | 0 |
+| Türkiyə | TV 264 (1080p) | ok_after_retry | 0 |
 | Beynəlxalq | NFL Network (1080p) | ok | 0 |
-| Rusiya | Telplus (720p) [Not 24/7] | unavailable_kept | 1 |
-| Rusiya | Astrahan.Ru TV (720p) | unavailable_kept | 1 |
-| Rusiya | Astrahan.Ru Sport (480p) | unavailable_kept | 1 |
 | Beynəlxalq | Fox Sports 2 (1080p) | ok | 0 |
-| Türkiyə | NBC News NOW | ok | 0 |
+| Türkiyə | NBC News NOW | ok_after_retry | 0 |
 | Azərbaycan | FTV | ok | 0 |
 | Beynəlxalq | Pluto TV Competition | ok | 0 |
 | Rusiya | Channel 12 (1080p) | ok | 0 |
 | Rusiya | Zvezda Plus HD (1080p) | ok | 0 |
 | Rusiya | OSN | ok | 0 |
-| Azərbaycan | İctimai TV (720p) | ok | 0 |
+| Azərbaycan | İctimai TV (1080p) | ok | 0 |
 | Azərbaycan | Xəzər TV (1080p) | ok | 0 |
 | Azərbaycan | ARB (1080p) | ok | 0 |
 | Azərbaycan | ARB 24 (1080p) | ok | 0 |
 | Azərbaycan | İdman TV (720p) | ok | 0 |
 | Beynəlxalq | TSN The Ocho (1080p) | ok | 0 |
-| Türkiyə | TRT Avaz (1440p) | unavailable_kept | 1 |
-| Türkiyə | TV 8 | ok | 0 |
+| Türkiyə | TV 8 | unavailable_kept | 1 |
 | Rusiya | 555 (720p) | ok | 0 |
 | Türkiyə | TV 8 (1080p) | ok | 0 |
 | Türkiyə | BR Nord | ok | 0 |
-| Beynəlxalq | CBS Sports HQ (720p) | unavailable_kept | 1 |
 | Rusiya | Нижний Новгород 24 (720p) [Not 24/7] | ok | 0 |
 | Rusiya | Moskva 24 (1080p) | ok | 0 |
 | Rusiya | Bashkortostan 24 (1080p) | ok | 0 |
 | Rusiya | Samara 24 (1080p) | ok | 0 |
 | Rusiya | Sibir 24 KYA (576p) | ok | 0 |
-| Rusiya | Ural 24 (1080p) | ok | 0 |
+| Rusiya | Ural 24 (576p) | ok | 0 |
 | Rusiya | Zapad 24 (1080p) | ok | 0 |
 | Rusiya | Volgograd 24 (720p) | ok | 0 |
 | Azərbaycan | GunAz TV | ok | 0 |
-| Rusiya | Arktika 24 (1080p) | ok | 0 |
-| Beynəlxalq | Swerve Combat (1080p) | ok | 0 |
+| Rusiya | Arktika 24 (1080p) | unavailable_kept | 1 |
+| Beynəlxalq | Swerve Combat (1080p) | unavailable_kept | 1 |
 | Türkiyə | ETV Manisa (1080p) [Not 24/7] | ok | 0 |
 | Türkiyə | FOX NEWS | ok | 0 |
 | Beynəlxalq | Red Bull TV AU (1080p) | ok | 0 |
-| Türkiyə | RT DEUTSCH | unavailable_kept | 1 |
 | Rusiya | TeleDom | ok | 0 |
 | Türkiyə | Koza TV | ok | 0 |
 | Türkiyə | Finans Turk TV (720p) | ok | 0 |
 | Türkiyə | TV4 (1080p) | ok | 0 |
 | Rusiya | 3ABN Russia (720p) | ok | 0 |
-| Rusiya | Govorit Moskva (720p) | unavailable_kept | 1 |
-| Rusiya | Mir Belogorya (1080p) [Geo-blocked] | unavailable_kept | 1 |
-| Rusiya | Oplot 2 (576p) [Geo-blocked] | unavailable_kept | 1 |
-| Türkiyə | NOW TV (720p) | unavailable_kept | 1 |
 | Rusiya | 360° (1080p) | ok | 0 |
-| Rusiya | Leomax 24 (1080p) | ok | 0 |
+| Rusiya | Leomax 24 (1080p) | ok_after_retry | 0 |
 | Rusiya | BST (1080p) | ok | 0 |
 | Türkiyə | Pati TV (1080p) | ok | 0 |
 | Türkiyə | Cine 5 TV (720p) | ok | 0 |
@@ -473,263 +458,278 @@ Son yoxlama (UTC): 2026-12-29T07:28:08+00:00
 | Beynəlxalq | Willow Sports (1080p) | ok | 0 |
 | Rusiya | Eurasia (720p) | ok | 0 |
 | Beynəlxalq | Billiard TV (1080p) [Geo-blocked] | ok | 0 |
-| Azərbaycan | Kanal 65 Music | unavailable_kept | 1 |
-| Türkiyə | Flash Haber TV | unavailable_kept | 1 |
 | Beynəlxalq | Tennis Channel (720p) | ok | 0 |
-| Rusiya | Pro Business (576p) | unavailable_kept | 1 |
-| Rusiya | Kongress TV (1080p) | unavailable_kept | 1 |
 | Rusiya | Tolk (720p) | ok | 0 |
 | Beynəlxalq | Setanta Sports+ Georgia (1080p) | ok | 0 |
 | Azərbaycan | Real TV (720p) | ok | 0 |
 | Türkiyə | DELUXE MUSIC | ok | 0 |
 | Beynəlxalq | NBC Sports NOW (1080p) | ok | 0 |
-| Türkiyə | Luys TV (1080p) | ok_after_retry | 0 |
-| Rusiya | Sportivnyy (1080p) | unavailable_kept | 1 |
+| Türkiyə | Luys TV (1080p) | ok | 0 |
 | Beynəlxalq | F1 Channel (1080p) [Geo-blocked] | ok | 0 |
-| Beynəlxalq | Pickleball TV (1080p) [Geo-blocked] | unavailable_kept | 1 |
-| Rusiya | YaPervyy (1080p) | unavailable_kept | 1 |
 | Rusiya | Current Time TV (1080p) | ok | 0 |
 | Türkiyə | TRT Diyanet Çocuk (1440p) | ok | 0 |
 | Rusiya | Angel TV Russian (720p) | ok | 0 |
 | Rusiya | Channel 4 (Russia) (576p) | ok | 0 |
-| Beynəlxalq | PokerGo | unavailable_kept | 1 |
-| Türkiyə | Al Jazeera | unavailable_kept | 1 |
-| Beynəlxalq | PBR RidePass (720p) | ok | 0 |
-| Türkiyə | TRT Cocuk (1440p) | unavailable_kept | 1 |
-| Azərbaycan | Now Music AZ | ok | 0 |
-| Beynəlxalq | Monster Jam (1080p) | unavailable_kept | 1 |
-| Beynəlxalq | MLB (720p) | unavailable_kept | 1 |
+| Beynəlxalq | PBR RidePass (720p) | unavailable_kept | 1 |
+| Azərbaycan | Now Music AZ | unavailable_kept | 1 |
 | Azərbaycan | Ulduz Music AZ | ok | 0 |
-| Beynəlxalq | ACL Cornhole TV (1080p) | unavailable_kept | 1 |
 | Rusiya | City Eden KinoMistika [Not 24/7] | ok | 0 |
-| Rusiya | City Eden KinoKlassika [Not 24/7] | unavailable_kept | 1 |
 | Azərbaycan | Balacan TV | ok | 0 |
-| Türkiyə | Tele 1 (360p) | unavailable_kept | 1 |
-| Türkiyə | Guneydogu TV (720p) | unavailable_kept | 1 |
 | Türkiyə | Lalegul TV (720p) | ok | 0 |
-| Rusiya | VIVA Russia | ok | 0 |
-| Türkiyə | Documentary+ | unavailable_kept | 2 |
-| Beynəlxalq | SportsGrid (1080p) | ok | 0 |
+| Rusiya | VIVA Russia | unavailable_kept | 1 |
+| Beynəlxalq | SportsGrid (1080p) | unavailable_kept | 1 |
 | Beynəlxalq | PGA Tour (1080p) | ok | 0 |
 | Türkiyə | ARD Alpha | ok | 0 |
 | Beynəlxalq | NFL Channel (720p) | ok | 0 |
-| Beynəlxalq | PFL MMA (720p) | ok | 0 |
-| Beynəlxalq | Golazo Network (720p) | ok | 0 |
-| Rusiya | Novorossiya TV (576p) [Geo-blocked] | ok_after_retry | 0 |
-| Rusiya | Tsargrad TV (1080p) [Geo-blocked] | ok | 0 |
-| Rusiya | DocuBox Russia | unavailable_kept | 2 |
-| Beynəlxalq | NHRA TV (1080p) | unavailable_kept | 2 |
-| Beynəlxalq | Pluto TV Snooker 900 (United States) | ok | 0 |
+| Beynəlxalq | PFL MMA (720p) | unavailable_kept | 1 |
+| Beynəlxalq | Golazo Network (720p) | unavailable_kept | 1 |
+| Rusiya | Novorossiya TV (576p) [Geo-blocked] | ok | 0 |
+| Rusiya | Tsargrad TV (1080p) [Geo-blocked] | unavailable_kept | 1 |
+| Beynəlxalq | Pluto TV Snooker 900 (United States) | unavailable_kept | 1 |
 | Türkiyə | TRT 3 (1080p) | ok | 0 |
 | Türkiyə | beIN Sports 1 Turk | ok | 0 |
-| Rusiya | Univer TV (1080p) | ok_after_retry | 0 |
-| Türkiyə | TRT Genc (1440p) [Geo-blocked] | unavailable_kept | 2 |
-| Rusiya | Channel 10 (Russia) (576i) | ok | 0 |
+| Rusiya | Univer TV (1080p) | ok | 0 |
+| Rusiya | Channel 10 (Russia) (576i) | unavailable_kept | 1 |
 | Rusiya | City Eden KinoAction [Not 24/7] | ok | 0 |
-| Rusiya | FightBox Rossiya | ok_after_retry | 0 |
+| Rusiya | FightBox Rossiya | unavailable_kept | 1 |
 | Türkiyə | Terra Mater WILD | ok | 0 |
-| Türkiyə | CGTN Documentry | ok | 0 |
-| Beynəlxalq | DraftKings Network (1080p) | ok | 0 |
-| Rusiya | Osetiya-Iryston (1080p) | unavailable_kept | 3 |
-| Rusiya | viju TV1000 action (1080p) | unavailable_kept | 4 |
-| Türkiyə | beIN Sports 4 Turk (1080p) | unavailable_kept | 4 |
-| Türkiyə | Cartoonito MENA Turkiye (1080p) | unavailable_kept | 4 |
-| Türkiyə | BabyTV Turkiye (1080p) | unavailable_kept | 4 |
-| Türkiyə | KANAL 7 | unavailable_kept | 4 |
-| Türkiyə | DHA (720p) [Not 24/7] | ok | 0 |
-| Beynəlxalq | Sony Sports Ten 2 (1080p) | unavailable_kept | 8 |
-| Beynəlxalq | American Ninja Warrior (1080p) | unavailable_kept | 8 |
-| Türkiyə | TRT 2 (1440p) [Geo-blocked] | unavailable_kept | 8 |
-| Türkiyə | TRT SPOR | unavailable_kept | 9 |
-| Beynəlxalq | Videoland Sports | unavailable_kept | 9 |
-| Türkiyə | ARAS TV (720p) [Not 24/7] | unavailable_kept | 10 |
-| Türkiyə | Tabii TV HD | unavailable_kept | 10 |
-| Türkiyə | TABII TV | unavailable_kept | 10 |
-| Türkiyə | Sozcu TV (1080p) | unavailable_kept | 11 |
-| Türkiyə | KRT (1080p) | unavailable_kept | 11 |
-| Türkiyə | A News (720p) | unavailable_kept | 11 |
-| Türkiyə | Tivibu Spor (720p) | unavailable_kept | 11 |
-| Rusiya | City Eden KinoDok [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden KinoAsia [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden AutoGid [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden Recepty Gurmana [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden Sirtaki TV [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden MedZdrav [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden KinoArt [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden Play [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden Birma Play [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden KinoDrama [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden KinoDetektiv [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden KinoFantastika [Not 24/7] | unavailable_kept | 13 |
-| Rusiya | City Eden KinoKomediya [Not 24/7] | unavailable_kept | 13 |
-| Beynəlxalq | NESN (1080p) | unavailable_kept | 14 |
-| Türkiyə | CNN INT | unavailable_kept | 14 |
-| Beynəlxalq | Belarus-5 (1080p) [Not 24/7] | unavailable_kept | 14 |
-| Beynəlxalq | beIN Sports English 1 (720p) | unavailable_kept | 15 |
-| Beynəlxalq | beIN Sports English 2 (720p) | unavailable_kept | 15 |
-| Beynəlxalq | beIN Sports English 3 (720p) | unavailable_kept | 15 |
-| Beynəlxalq | Eurosport (1080p) | unavailable_kept | 15 |
-| Beynəlxalq | ESPN8: The Ocho (1080p) | unavailable_kept | 16 |
-| Türkiyə | Semerkand TV (1080p) [Not 24/7] | unavailable_kept | 17 |
-| Rusiya | City Eden Classic Music [Not 24/7] | unavailable_kept | 17 |
-| Türkiyə | Bir TV (720p) | unavailable_kept | 18 |
-| Türkiyə | TRT 1 (1440p) | unavailable_kept | 19 |
-| Beynəlxalq | KTV Sport (1080p) | unavailable_kept | 20 |
-| Türkiyə | TJK TV (1080p) | ok | 0 |
-| Azərbaycan | Medeniyyet TV [Geo-blocked] | unavailable_kept | 32 |
-| Beynəlxalq | BEK Sports West (720p) | unavailable_kept | 34 |
-| Beynəlxalq | Eleven Sports 1 | unavailable_kept | 36 |
-| Beynəlxalq | Eleven Sports 3 (1080p) | unavailable_kept | 36 |
-| Beynəlxalq | Eleven Sports 4 (1080p) | unavailable_kept | 36 |
-| Beynəlxalq | Eleven Sports 2 (1080p) | unavailable_kept | 36 |
-| Rusiya | City Eden TV [Not 24/7] | unavailable_kept | 37 |
-| Azərbaycan | Ses TV [Geo-blocked] | unavailable_kept | 42 |
-| Azərbaycan | CBC Sport (720p) | unavailable_kept | 42 |
-| Beynəlxalq | Voyo Events [Not 24/7] | unavailable_kept | 45 |
-| Beynəlxalq | beIN Sports USA (432p) | unavailable_kept | 45 |
-| Beynəlxalq | Marquee Sports Network (1080p) | unavailable_kept | 45 |
-| Türkiyə | ATV Avrupa (576p) | unavailable_kept | 45 |
-| Azərbaycan | KN Music TV | unavailable_kept | 45 |
-| Türkiyə | KN Music TV | unavailable_kept | 45 |
-| Azərbaycan | KN Music TV (1080p) | unavailable_kept | 45 |
-| Beynəlxalq | Golf Channel (United States) (432p) | unavailable_kept | 45 |
-| Türkiyə | CBC News | unavailable_kept | 45 |
-| Beynəlxalq | Formula 1 AntenaPlay (576i) [Not 24/7] | unavailable_kept | 46 |
-| Rusiya | TV-3 HD (576p) | unavailable_kept | 46 |
-| Rusiya | OTR (576p) | unavailable_kept | 46 |
-| Beynəlxalq | Eurosport (Norway) | unavailable_kept | 46 |
-| Rusiya | viju+ Sport HD (576p) | unavailable_kept | 47 |
-| Beynəlxalq | Sky Sports Football | unavailable_kept | 48 |
-| Türkiyə | TRT Spor Yildiz (1440p) [Geo-blocked] | unavailable_kept | 52 |
-| Türkiyə | CBS NEWS | unavailable_kept | 53 |
-| Türkiyə | 24 HABER | unavailable_kept | 54 |
-| Beynəlxalq | Sky Sports News (Ireland) (1080p) | unavailable_kept | 54 |
-| Beynəlxalq | Overtime (1080p) | unavailable_kept | 54 |
-| Türkiyə | ABC NEWS | unavailable_kept | 56 |
-| Rusiya | Telecafe (Russia) (1080p) | unavailable_kept | 58 |
-| Rusiya | Gulli Girl (1080p) | unavailable_kept | 58 |
-| Rusiya | Ohotnik i rybolov HD (1080p) | unavailable_kept | 58 |
-| Rusiya | Priklyucheniya HD (1080p) | unavailable_kept | 58 |
-| Rusiya | Trace Sport Stars Russia (1080p) | unavailable_kept | 58 |
-| Rusiya | V gostyakh u skazki (1080p) | unavailable_kept | 58 |
-| Rusiya | Auto Plus (1080p) | unavailable_kept | 58 |
-| Rusiya | Cinema (Russia) (1080p) | unavailable_kept | 58 |
-| Rusiya | Da Vinci (1080p) | unavailable_kept | 58 |
-| Rusiya | KinoHit (1080p) | unavailable_kept | 58 |
-| Rusiya | Kinopokaz (1080p) | unavailable_kept | 58 |
-| Rusiya | Kinosvidanie (1080p) | unavailable_kept | 58 |
-| Rusiya | Muzyka Pervogo (1080p) | unavailable_kept | 58 |
-| Rusiya | Retro (1080p) | unavailable_kept | 58 |
-| Rusiya | Rodnoe Kino (1080p) | unavailable_kept | 58 |
-| Rusiya | viju Nature (1080p) | unavailable_kept | 58 |
-| Rusiya | Drive (576i) | unavailable_kept | 58 |
-| Rusiya | Ryzhiy (576i) | unavailable_kept | 58 |
-| Türkiyə | ABC News | unavailable_kept | 61 |
-| Türkiyə | ABC NEWS AUSTRALIA | unavailable_kept | 61 |
-| Türkiyə | Alanya Posta TV (1080p) | unavailable_kept | 62 |
-| Türkiyə | CHANNEL NEWS ASIA | unavailable_kept | 61 |
-| Türkiyə | Erzurum Web TV (720p) | unavailable_kept | 63 |
-| Türkiyə | Kanal 3 (1080p) [Not 24/7] | unavailable_kept | 61 |
-| Türkiyə | KANAL F ÇOCUK | unavailable_kept | 121 |
-| Türkiyə | TGRT Belgesel TV (576p) [Not 24/7] | unavailable_kept | 121 |
-| Türkiyə | TRT EBA Ilkokul (720p) | unavailable_kept | 121 |
-| Türkiyə | TRT EBA Lise (720p) | unavailable_kept | 121 |
-| Türkiyə | VEVO HP RB | unavailable_kept | 61 |
-| Türkiyə | VEVO POP | unavailable_kept | 61 |
-| Türkiyə | VEVO POP FAST | unavailable_kept | 61 |
-| Rusiya | Vremya (720p) | unavailable_kept | 121 |
-| Rusiya | 1HD Music Television (1080p) | unavailable_kept | 63 |
-| Rusiya | Amedia Hit (1080p) | unavailable_kept | 82 |
-| Rusiya | Animal Planet (Russia) (1080p) | unavailable_kept | 82 |
-| Rusiya | Blokbaster HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Classic Music (1080p) | unavailable_kept | 82 |
-| Rusiya | Dikaya rybalka HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Discovery Channel (Russia) (1080p) | replaced | 0 |
-| Rusiya | Dom kino Premium HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Evrokino HD (576p) | unavailable_kept | 63 |
-| Rusiya | Fashion&LifeStyle (1080p) | unavailable_kept | 82 |
-| Rusiya | Food Network (Russia) (1080p) | unavailable_kept | 82 |
-| Rusiya | Hit HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Investigation Discovery (Russia) (1080p) | unavailable_kept | 82 |
-| Rusiya | Kapitan Fantastika (1080p) | unavailable_kept | 82 |
-| Rusiya | LDPR TV (1080p) | unavailable_kept | 109 |
-| Rusiya | Live Music Channel HD (1080p) | unavailable_kept | 71 |
-| Rusiya | Mezzo Live (1080p) | unavailable_kept | 82 |
-| Rusiya | O! International (720p) | unavailable_kept | 72 |
-| Rusiya | Premialnoe HD (1080p) | unavailable_kept | 82 |
-| Rusiya | RTG TV HD (1080p) | unavailable_kept | 71 |
-| Rusiya | Russian Extreme Ultra (1440p) | unavailable_kept | 71 |
-| Rusiya | Shokiruyushchee HD (1080p) | unavailable_kept | 82 |
-| Rusiya | START Air (1080p) | unavailable_kept | 63 |
-| Rusiya | TLC (Russia) (1080p) | replaced | 0 |
-| Rusiya | Travel Channel (Russia) (1080p) | unavailable_kept | 82 |
-| Rusiya | Travel+Adventure HD (1080p) | unavailable_kept | 82 |
-| Rusiya | V mire zhivotnykh (1080p) | unavailable_kept | 82 |
-| Rusiya | viju TV1000 novella HD (1080p) | unavailable_kept | 71 |
-| Rusiya | viju TV1000 romantica HD (1080p) | unavailable_kept | 71 |
-| Rusiya | viju+ Comedy HD (1080p) | unavailable_kept | 71 |
-| Rusiya | viju+ Megahit HD (1080p) | unavailable_kept | 71 |
-| Rusiya | viju+ Planet HD (1080p) | unavailable_kept | 82 |
-| Rusiya | viju+ Premiere HD (1080p) | unavailable_kept | 71 |
-| Rusiya | viju+ Serial HD (1080p) | unavailable_kept | 71 |
-| Rusiya | Zhivaya priroda HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Dushevnoe HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Komediynoe HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Moya stikhiya HD (1080p) | unavailable_kept | 82 |
-| Türkiyə | TRT Belgesel | unavailable_kept | 120 |
-| Rusiya | Dikaya okhota HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Match! Boets (1080p) | unavailable_kept | 82 |
-| Rusiya | Nashe muzhskoe HD (1080p) | unavailable_kept | 82 |
-| Rusiya | Okko Futbol (576p) | unavailable_kept | 85 |
-| Rusiya | Ostrosyuzhetnoye HD (1080p) | unavailable_kept | 82 |
-| Beynəlxalq | DD Sports HD (1080p) | unavailable_kept | 61 |
-| Beynəlxalq | Fox Deportes (720p) | unavailable_kept | 61 |
-| Beynəlxalq | Kozoom TV (1080p) | unavailable_kept | 62 |
-| Beynəlxalq | Premier Sports 2 (1080p) | unavailable_kept | 61 |
-| Beynəlxalq | Premier Sports (1080p) | unavailable_kept | 61 |
-| Beynəlxalq | RACER International (1080p) | unavailable_kept | 61 |
-| Beynəlxalq | Racer Network (1080p) | unavailable_kept | 61 |
-| Beynəlxalq | REV'N Action (720p) [Geo-blocked] | unavailable_kept | 61 |
-| Beynəlxalq | Setanta Sports 1 Eurasia (1080p) | unavailable_kept | 83 |
-| Beynəlxalq | Sky Sports F1 (720p) | unavailable_kept | 74 |
-| Beynəlxalq | Sky Sports NFL (720p) | unavailable_kept | 87 |
-| Beynəlxalq | Sport 1 Baltic (1080p) | unavailable_kept | 82 |
-| Beynəlxalq | Sport 5 (1080p) | unavailable_kept | 82 |
-| Beynəlxalq | Stadium (1080p) | unavailable_kept | 61 |
-| Beynəlxalq | Setanta Sports 2 Eurasia (1080p) | unavailable_kept | 83 |
-| Rusiya | Russkiy roman (1080p) | unavailable_kept | 82 |
-| Rusiya | Saphire (1080p) | unavailable_kept | 71 |
-| Beynəlxalq | Willow (720p) | unavailable_kept | 107 |
-| Beynəlxalq | Sky Sports News (1080p) | unavailable_kept | 87 |
-| Beynəlxalq | Star Sports Select 2 HD (720p) | unavailable_kept | 107 |
-| Beynəlxalq | TAP Sports (1080p) [Geo-blocked] | unavailable_kept | 61 |
-| Beynəlxalq | DAZN 1 Germany | unavailable_kept | 105 |
-| Beynəlxalq | DAZN 2 Germany | unavailable_kept | 105 |
-| Beynəlxalq | Eurosport 4K Romania (2160p) [Geo-blocked] | unavailable_kept | 74 |
-| Beynəlxalq | Eurosport (France) | unavailable_kept | 85 |
-| Beynəlxalq | Eurovision Sport (1080p) | unavailable_kept | 61 |
-| Rusiya | TERRA (1080p) | unavailable_kept | 62 |
-| Rusiya | Match! Planeta (576p) | unavailable_kept | 78 |
-| Rusiya | START World (1080p) | unavailable_kept | 78 |
-| Rusiya | .black HD (1080p) | unavailable_kept | 79 |
-| Azərbaycan | AnewZ (no headers) (1080p) | unavailable_kept | 74 |
-| Rusiya | BRIDGE Dance (720p) [Geo-blocked] | unavailable_kept | 70 |
-| Rusiya | BRIDGE Jazz (720p) [Geo-blocked] | unavailable_kept | 70 |
-| Rusiya | BRIDGE Rap (720p) [Geo-blocked] | unavailable_kept | 74 |
-| Rusiya | BRIDGE RNB (720p) [Geo-blocked] | unavailable_kept | 74 |
-| Rusiya | BRIDGE Soul (720p) [Geo-blocked] | unavailable_kept | 74 |
-| Rusiya | BRIDGE Symphony (720p) [Geo-blocked] | unavailable_kept | 70 |
-| Rusiya | BRIDGE Vostok (720p) [Geo-blocked] | unavailable_kept | 70 |
-| Rusiya | Mini Disco (720p) [Geo-blocked] | unavailable_kept | 70 |
-| Rusiya | Verba (720p) [Geo-blocked] | unavailable_kept | 70 |
-| Rusiya | Glazami Turista (1080p) | unavailable_kept | 62 |
-| Rusiya | Tochka.rf (1080p) | unavailable_kept | 62 |
-| Rusiya | SONGTV Russia | unavailable_kept | 55 |
-| Rusiya | Che! (576p) | unavailable_kept | 54 |
-| Rusiya | Mult HD (576p) | unavailable_kept | 54 |
-| Rusiya | STS Love (576p) | unavailable_kept | 54 |
-| Rusiya | TNT4 (576p) | unavailable_kept | 54 |
+| Türkiyə | CGTN Documentry | unavailable_kept | 1 |
+| Beynəlxalq | DraftKings Network (1080p) | ok_after_retry | 0 |
+| Türkiyə | DHA (720p) [Not 24/7] | unavailable_kept | 1 |
+| Türkiyə | TJK TV (1080p) | unavailable_kept | 1 |
+| Rusiya | Discovery Channel (Russia) (1080p) | ok | 0 |
+| Rusiya | TLC (Russia) (1080p) | ok | 0 |
 | Beynəlxalq | Fite (1080p) | ok | 0 |
+| Rusiya | Pobeda / Победа (576p) | ok | 0 |
+| Rusiya | TNT (Russia) (576p) | ok | 0 |
+| Beynəlxalq | Brondby TV | ok_after_retry | 0 |
+| Beynəlxalq | Pluto TV Handboll Highlights | ok | 0 |
+| Rusiya | RT Balkan (1080p) | ok_after_retry | 0 |
+| Rusiya | Telplus (1080p) [Not 24/7] | ok | 0 |
+| Rusiya | Astrahan.Ru TV (1080p) | ok | 0 |
+| Rusiya | Astrahan.Ru Sport (720p) | ok | 0 |
+| Türkiyə | TRT Avaz (1440p) | replaced | 0 |
+| Beynəlxalq | CBS Sports HQ (684p) | ok | 0 |
+| Türkiyə | RT DEUTSCH | ok | 0 |
+| Rusiya | Govorit Moskva (720p) | ok | 0 |
+| Rusiya | Mir Belogorya (1080p) [Geo-blocked] | ok | 0 |
+| Rusiya | Oplot 2 (576p) [Geo-blocked] | ok | 0 |
+| Türkiyə | NOW TV (720p) | ok | 0 |
+| Azərbaycan | Kanal 65 Music | ok | 0 |
+| Türkiyə | Flash Haber TV | ok_after_retry | 0 |
+| Rusiya | Pro Business (576p) | ok | 0 |
+| Rusiya | Kongress TV (1080p) | ok | 0 |
+| Rusiya | Sportivnyy (1080p) | ok | 0 |
+| Beynəlxalq | Pickleball TV (1080p) [Geo-blocked] | ok | 0 |
+| Rusiya | YaPervyy (1080p) | unavailable_kept | 2 |
+| Beynəlxalq | PokerGo | ok | 0 |
+| Türkiyə | Al Jazeera | unavailable_kept | 2 |
+| Türkiyə | TRT Cocuk (1440p) | unavailable_kept | 2 |
+| Beynəlxalq | Monster Jam (1080p) | unavailable_kept | 2 |
+| Beynəlxalq | MLB (720p) | ok | 0 |
+| Beynəlxalq | ACL Cornhole TV (1080p) | unavailable_kept | 2 |
+| Rusiya | City Eden KinoKlassika [Not 24/7] | unavailable_kept | 2 |
+| Türkiyə | Tele 1 (360p) | unavailable_kept | 2 |
+| Türkiyə | Guneydogu TV (720p) | unavailable_kept | 2 |
+| Türkiyə | Documentary+ | ok | 0 |
+| Rusiya | DocuBox Russia | unavailable_kept | 3 |
+| Beynəlxalq | NHRA TV (1080p) | ok | 0 |
+| Türkiyə | TRT Genc (1440p) [Geo-blocked] | unavailable_kept | 3 |
+| Rusiya | Osetiya-Iryston (1080p) | unavailable_kept | 4 |
+| Rusiya | viju TV1000 action (1080p) | unavailable_kept | 5 |
+| Türkiyə | beIN Sports 4 Turk (1080p) | unavailable_kept | 5 |
+| Türkiyə | Cartoonito MENA Turkiye (1080p) | unavailable_kept | 5 |
+| Türkiyə | BabyTV Turkiye (1080p) | unavailable_kept | 5 |
+| Türkiyə | KANAL 7 | unavailable_kept | 5 |
+| Beynəlxalq | Sony Sports Ten 2 (1080p) | unavailable_kept | 9 |
+| Beynəlxalq | American Ninja Warrior (1080p) | unavailable_kept | 9 |
+| Türkiyə | TRT 2 (1440p) [Geo-blocked] | unavailable_kept | 9 |
+| Türkiyə | TRT SPOR | unavailable_kept | 10 |
+| Beynəlxalq | Videoland Sports | unavailable_kept | 10 |
+| Türkiyə | ARAS TV (720p) [Not 24/7] | unavailable_kept | 11 |
+| Türkiyə | Tabii TV HD | unavailable_kept | 11 |
+| Türkiyə | TABII TV | unavailable_kept | 11 |
+| Türkiyə | Sozcu TV (1080p) | unavailable_kept | 12 |
+| Türkiyə | KRT (1080p) | unavailable_kept | 12 |
+| Türkiyə | A News (720p) | unavailable_kept | 12 |
+| Türkiyə | Tivibu Spor (720p) | unavailable_kept | 12 |
+| Rusiya | City Eden KinoDok [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden KinoAsia [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden AutoGid [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden Recepty Gurmana [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden Sirtaki TV [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden MedZdrav [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden KinoArt [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden Play [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden Birma Play [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden KinoDrama [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden KinoDetektiv [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden KinoFantastika [Not 24/7] | unavailable_kept | 14 |
+| Rusiya | City Eden KinoKomediya [Not 24/7] | unavailable_kept | 14 |
+| Beynəlxalq | NESN (1080p) | unavailable_kept | 15 |
+| Türkiyə | CNN INT | unavailable_kept | 15 |
+| Beynəlxalq | Belarus-5 (1080p) [Not 24/7] | unavailable_kept | 15 |
+| Beynəlxalq | beIN Sports English 1 (720p) | unavailable_kept | 16 |
+| Beynəlxalq | beIN Sports English 2 (720p) | unavailable_kept | 16 |
+| Beynəlxalq | beIN Sports English 3 (720p) | unavailable_kept | 16 |
+| Beynəlxalq | Eurosport (1080p) | unavailable_kept | 16 |
+| Beynəlxalq | ESPN8: The Ocho (1080p) | unavailable_kept | 17 |
+| Türkiyə | Semerkand TV (1080p) [Not 24/7] | unavailable_kept | 18 |
+| Rusiya | City Eden Classic Music [Not 24/7] | unavailable_kept | 18 |
+| Türkiyə | Bir TV (720p) | unavailable_kept | 19 |
+| Türkiyə | TRT 1 (1440p) | unavailable_kept | 20 |
+| Beynəlxalq | KTV Sport (1080p) | replaced | 0 |
+| Azərbaycan | Medeniyyet TV [Geo-blocked] | unavailable_kept | 33 |
+| Beynəlxalq | BEK Sports West (720p) | unavailable_kept | 35 |
+| Beynəlxalq | Eleven Sports 1 | unavailable_kept | 37 |
+| Beynəlxalq | Eleven Sports 3 (1080p) | unavailable_kept | 37 |
+| Beynəlxalq | Eleven Sports 4 (1080p) | unavailable_kept | 37 |
+| Beynəlxalq | Eleven Sports 2 (1080p) | unavailable_kept | 37 |
+| Rusiya | City Eden TV [Not 24/7] | unavailable_kept | 38 |
+| Azərbaycan | Ses TV [Geo-blocked] | unavailable_kept | 43 |
+| Azərbaycan | CBC Sport (720p) | unavailable_kept | 43 |
+| Beynəlxalq | Voyo Events [Not 24/7] | unavailable_kept | 46 |
+| Beynəlxalq | beIN Sports USA (432p) | unavailable_kept | 46 |
+| Beynəlxalq | Marquee Sports Network (1080p) | unavailable_kept | 46 |
+| Türkiyə | ATV Avrupa (576p) | unavailable_kept | 46 |
+| Azərbaycan | KN Music TV | unavailable_kept | 46 |
+| Türkiyə | KN Music TV | unavailable_kept | 46 |
+| Azərbaycan | KN Music TV (1080p) | unavailable_kept | 46 |
+| Beynəlxalq | Golf Channel (United States) (432p) | unavailable_kept | 46 |
+| Türkiyə | CBC News | ok_after_retry | 0 |
+| Beynəlxalq | Formula 1 AntenaPlay (576i) [Not 24/7] | unavailable_kept | 47 |
+| Rusiya | TV-3 HD (576p) | unavailable_kept | 47 |
+| Rusiya | OTR (576p) | unavailable_kept | 47 |
+| Beynəlxalq | Eurosport (Norway) | unavailable_kept | 47 |
+| Rusiya | viju+ Sport HD (576p) | unavailable_kept | 48 |
+| Beynəlxalq | Sky Sports Football | unavailable_kept | 49 |
+| Türkiyə | TRT Spor Yildiz (1440p) [Geo-blocked] | unavailable_kept | 53 |
+| Türkiyə | CBS NEWS | unavailable_kept | 54 |
+| Türkiyə | 24 HABER | unavailable_kept | 55 |
+| Beynəlxalq | Sky Sports News (Ireland) (1080p) | unavailable_kept | 55 |
+| Beynəlxalq | Overtime (1080p) | unavailable_kept | 55 |
+| Türkiyə | ABC NEWS | unavailable_kept | 57 |
+| Rusiya | Telecafe (Russia) (1080p) | unavailable_kept | 59 |
+| Rusiya | Gulli Girl (1080p) | unavailable_kept | 59 |
+| Rusiya | Ohotnik i rybolov HD (1080p) | unavailable_kept | 59 |
+| Rusiya | Priklyucheniya HD (1080p) | unavailable_kept | 59 |
+| Rusiya | Trace Sport Stars Russia (1080p) | unavailable_kept | 59 |
+| Rusiya | V gostyakh u skazki (1080p) | unavailable_kept | 59 |
+| Rusiya | Auto Plus (1080p) | unavailable_kept | 59 |
+| Rusiya | Cinema (Russia) (1080p) | unavailable_kept | 59 |
+| Rusiya | Da Vinci (1080p) | unavailable_kept | 59 |
+| Rusiya | KinoHit (1080p) | unavailable_kept | 59 |
+| Rusiya | Kinopokaz (1080p) | unavailable_kept | 59 |
+| Rusiya | Kinosvidanie (1080p) | unavailable_kept | 59 |
+| Rusiya | Muzyka Pervogo (1080p) | unavailable_kept | 59 |
+| Rusiya | Retro (1080p) | unavailable_kept | 59 |
+| Rusiya | Rodnoe Kino (1080p) | unavailable_kept | 59 |
+| Rusiya | viju Nature (1080p) | unavailable_kept | 59 |
+| Rusiya | Drive (576i) | unavailable_kept | 59 |
+| Rusiya | Ryzhiy (576i) | unavailable_kept | 59 |
+| Türkiyə | ABC News | unavailable_kept | 62 |
+| Türkiyə | ABC NEWS AUSTRALIA | unavailable_kept | 62 |
+| Türkiyə | Alanya Posta TV (1080p) | unavailable_kept | 63 |
+| Türkiyə | CHANNEL NEWS ASIA | unavailable_kept | 62 |
+| Türkiyə | Erzurum Web TV (720p) | unavailable_kept | 64 |
+| Türkiyə | Kanal 3 (1080p) [Not 24/7] | unavailable_kept | 62 |
+| Türkiyə | KANAL F ÇOCUK | unavailable_kept | 122 |
+| Türkiyə | TGRT Belgesel TV (576p) [Not 24/7] | unavailable_kept | 122 |
+| Türkiyə | TRT EBA Ilkokul (720p) | unavailable_kept | 122 |
+| Türkiyə | TRT EBA Lise (720p) | unavailable_kept | 122 |
+| Türkiyə | VEVO HP RB | unavailable_kept | 62 |
+| Türkiyə | VEVO POP | unavailable_kept | 62 |
+| Türkiyə | VEVO POP FAST | unavailable_kept | 62 |
+| Rusiya | Vremya (720p) | unavailable_kept | 122 |
+| Rusiya | 1HD Music Television (1080p) | unavailable_kept | 64 |
+| Rusiya | Amedia Hit (1080p) | unavailable_kept | 83 |
+| Rusiya | Animal Planet (Russia) (1080p) | unavailable_kept | 83 |
+| Rusiya | Blokbaster HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Classic Music (1080p) | unavailable_kept | 83 |
+| Rusiya | Dikaya rybalka HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Dom kino Premium HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Evrokino HD (576p) | unavailable_kept | 64 |
+| Rusiya | Fashion&LifeStyle (1080p) | unavailable_kept | 83 |
+| Rusiya | Food Network (Russia) (1080p) | unavailable_kept | 83 |
+| Rusiya | Hit HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Investigation Discovery (Russia) (1080p) | unavailable_kept | 83 |
+| Rusiya | Kapitan Fantastika (1080p) | unavailable_kept | 83 |
+| Rusiya | LDPR TV (1080p) | unavailable_kept | 110 |
+| Rusiya | Live Music Channel HD (1080p) | unavailable_kept | 72 |
+| Rusiya | Mezzo Live (1080p) | unavailable_kept | 83 |
+| Rusiya | O! International (720p) | unavailable_kept | 73 |
+| Rusiya | Premialnoe HD (1080p) | unavailable_kept | 83 |
+| Rusiya | RTG TV HD (1080p) | unavailable_kept | 72 |
+| Rusiya | Russian Extreme Ultra (1440p) | unavailable_kept | 72 |
+| Rusiya | Shokiruyushchee HD (1080p) | unavailable_kept | 83 |
+| Rusiya | START Air (1080p) | unavailable_kept | 64 |
+| Rusiya | Travel Channel (Russia) (1080p) | unavailable_kept | 83 |
+| Rusiya | Travel+Adventure HD (1080p) | unavailable_kept | 83 |
+| Rusiya | V mire zhivotnykh (1080p) | unavailable_kept | 83 |
+| Rusiya | viju TV1000 novella HD (1080p) | unavailable_kept | 72 |
+| Rusiya | viju TV1000 romantica HD (1080p) | unavailable_kept | 72 |
+| Rusiya | viju+ Comedy HD (1080p) | unavailable_kept | 72 |
+| Rusiya | viju+ Megahit HD (1080p) | unavailable_kept | 72 |
+| Rusiya | viju+ Planet HD (1080p) | unavailable_kept | 83 |
+| Rusiya | viju+ Premiere HD (1080p) | unavailable_kept | 72 |
+| Rusiya | viju+ Serial HD (1080p) | unavailable_kept | 72 |
+| Rusiya | Zhivaya priroda HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Dushevnoe HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Komediynoe HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Moya stikhiya HD (1080p) | unavailable_kept | 83 |
+| Türkiyə | TRT Belgesel | unavailable_kept | 121 |
+| Rusiya | Dikaya okhota HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Match! Boets (1080p) | unavailable_kept | 83 |
+| Rusiya | Nashe muzhskoe HD (1080p) | unavailable_kept | 83 |
+| Rusiya | Okko Futbol (576p) | unavailable_kept | 86 |
+| Rusiya | Ostrosyuzhetnoye HD (1080p) | unavailable_kept | 83 |
+| Beynəlxalq | DD Sports HD (1080p) | unavailable_kept | 62 |
+| Beynəlxalq | Fox Deportes (720p) | unavailable_kept | 62 |
+| Beynəlxalq | Kozoom TV (1080p) | unavailable_kept | 63 |
+| Beynəlxalq | Premier Sports 2 (1080p) | unavailable_kept | 62 |
+| Beynəlxalq | Premier Sports (1080p) | unavailable_kept | 62 |
+| Beynəlxalq | RACER International (1080p) | unavailable_kept | 62 |
+| Beynəlxalq | Racer Network (1080p) | unavailable_kept | 62 |
+| Beynəlxalq | REV'N Action (720p) [Geo-blocked] | unavailable_kept | 62 |
+| Beynəlxalq | Setanta Sports 1 Eurasia (1080p) | unavailable_kept | 84 |
+| Beynəlxalq | Sky Sports F1 (720p) | unavailable_kept | 75 |
+| Beynəlxalq | Sky Sports NFL (720p) | unavailable_kept | 88 |
+| Beynəlxalq | Sport 1 Baltic (1080p) | unavailable_kept | 83 |
+| Beynəlxalq | Sport 5 (1080p) | unavailable_kept | 83 |
+| Beynəlxalq | Stadium (1080p) | unavailable_kept | 62 |
+| Beynəlxalq | Setanta Sports 2 Eurasia (1080p) | unavailable_kept | 84 |
+| Rusiya | Russkiy roman (1080p) | unavailable_kept | 83 |
+| Rusiya | Saphire (1080p) | unavailable_kept | 72 |
+| Beynəlxalq | Willow (720p) | unavailable_kept | 108 |
+| Beynəlxalq | Sky Sports News (1080p) | unavailable_kept | 88 |
+| Beynəlxalq | Star Sports Select 2 HD (720p) | unavailable_kept | 108 |
+| Beynəlxalq | TAP Sports (1080p) [Geo-blocked] | unavailable_kept | 62 |
+| Beynəlxalq | DAZN 1 Germany | unavailable_kept | 106 |
+| Beynəlxalq | DAZN 2 Germany | unavailable_kept | 106 |
+| Beynəlxalq | Eurosport 4K Romania (2160p) [Geo-blocked] | unavailable_kept | 75 |
+| Beynəlxalq | Eurosport (France) | unavailable_kept | 86 |
+| Beynəlxalq | Eurovision Sport (1080p) | unavailable_kept | 62 |
+| Rusiya | TERRA (1080p) | unavailable_kept | 63 |
+| Rusiya | Match! Planeta (576p) | unavailable_kept | 79 |
+| Rusiya | START World (1080p) | unavailable_kept | 79 |
+| Rusiya | .black HD (1080p) | unavailable_kept | 80 |
+| Azərbaycan | AnewZ (no headers) (1080p) | unavailable_kept | 75 |
+| Rusiya | BRIDGE Dance (720p) [Geo-blocked] | unavailable_kept | 71 |
+| Rusiya | BRIDGE Jazz (720p) [Geo-blocked] | unavailable_kept | 71 |
+| Rusiya | BRIDGE Rap (720p) [Geo-blocked] | unavailable_kept | 75 |
+| Rusiya | BRIDGE RNB (720p) [Geo-blocked] | unavailable_kept | 75 |
+| Rusiya | BRIDGE Soul (720p) [Geo-blocked] | unavailable_kept | 75 |
+| Rusiya | BRIDGE Symphony (720p) [Geo-blocked] | unavailable_kept | 71 |
+| Rusiya | BRIDGE Vostok (720p) [Geo-blocked] | unavailable_kept | 71 |
+| Rusiya | Mini Disco (720p) [Geo-blocked] | unavailable_kept | 71 |
+| Rusiya | Verba (720p) [Geo-blocked] | unavailable_kept | 71 |
+| Rusiya | Glazami Turista (1080p) | unavailable_kept | 63 |
+| Rusiya | Tochka.rf (1080p) | unavailable_kept | 63 |
+| Rusiya | SONGTV Russia | unavailable_kept | 56 |
+| Rusiya | Che! (576p) | unavailable_kept | 55 |
+| Rusiya | Mult HD (576p) | unavailable_kept | 55 |
+| Rusiya | STS Love (576p) | unavailable_kept | 55 |
+| Rusiya | TNT4 (576p) | unavailable_kept | 55 |
 
 Cari link eyni icrada iki dəfə açılmazsa, işlək alternativ həmin icrada seçilir. Alternativ tapılmasa, kanal saxlanılır.
 Yoxlama video fraqmentinin alınmasını təsdiqləyir; uzunmüddətli oynatma, səs və coğrafi əlçatanlıq zəmanəti deyil.
@@ -756,7 +756,7 @@ Mənbə xətalarının sayı: 0
 | Nashe muzhskoe HD (1080p) | Rusiya | 0×0 |
 | Nashe Novoe Kino (576p) | Rusiya | 720×576 |
 | NST (576p) | Horror | 720×576 |
-| Pobeda / Победа (576p) | Rusiya | 0×576 |
+| Pobeda / Победа (576p) | Rusiya | 1024×576 |
 | Rodnoe Kino (1080p) | Rusiya | 0×0 |
 | Russkiy roman (1080p) | Rusiya | 0×0 |
 | START Air (1080p) | Rusiya | 0×0 |
